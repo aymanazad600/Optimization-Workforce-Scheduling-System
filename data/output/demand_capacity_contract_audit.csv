@@ -1,0 +1,17 @@
+metric,value
+total_required_hours,3616
+full_time_employee_count,41
+part_time_employee_count,19
+full_time_min_target_per_employee,64
+full_time_ideal_target_per_employee,80
+part_time_stated_min_per_employee,38
+part_time_operational_min_per_employee,40
+full_time_min_target_total_hours,2624
+full_time_ideal_target_total_hours,3280
+part_time_stated_min_total_hours,722
+part_time_operational_min_total_hours,760
+combined_operational_minimum_hours,3384
+hours_remaining_after_all_minimums,232
+full_time_ideal_plus_part_time_min_hours,4040
+hours_remaining_after_all_full_time_ideal,-424
+demand_status,PASS: All contract minimums are feasible; remaining hours should be allocated toward Full-Time ideal targets

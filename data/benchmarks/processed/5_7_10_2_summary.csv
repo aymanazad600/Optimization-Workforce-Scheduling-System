@@ -1,0 +1,2 @@
+file_name,horizon_days,num_tasks,num_staff,cover_rows,expected_cover_rows,cover_rows_match_expected,total_min_cover_intervals,total_max_cover_intervals,total_min_cover_hours,total_max_cover_hours
+5_7_10_2.txt,7,2,10,1344,1344,True,1208,1208,302.0,302.0

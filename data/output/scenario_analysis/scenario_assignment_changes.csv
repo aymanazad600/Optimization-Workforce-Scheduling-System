@@ -1,0 +1,5 @@
+scenario_name,assignments_removed_vs_balanced,assignments_added_vs_balanced,total_assignment_pair_changes,employees_with_changed_schedules,identical_to_balanced
+Balanced,0,0,0,0,True
+Cost Focused,218,218,436,59,False
+Employee Friendly,246,246,492,60,False
+Fairness Focused,225,225,450,59,False

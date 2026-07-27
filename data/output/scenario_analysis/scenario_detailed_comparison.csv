@@ -1,0 +1,5 @@
+scenario_name,total_labor_cost,average_preference_score_exact,total_preference_score,total_preference_penalty,fairness_score_exact,coverage_rate,total_overtime_hours,full_time_minimum_success_rate,part_time_minimum_success_rate,assignment_count,assignments_removed_vs_balanced,assignments_added_vs_balanced,total_assignment_pair_changes,employees_with_changed_schedules,identical_to_balanced,is_lowest_cost,is_best_preference,is_best_fairness,protected_rules_pass
+Balanced,79208.56,3.409292,1541.0,719.0,97.82,100.0,0.0,100.0,100.0,452,0,0,0,0,True,False,False,True,True
+Cost Focused,79199.84,3.40708,1540.0,720.0,97.82,100.0,0.0,100.0,100.0,452,218,218,436,59,False,True,False,True,True
+Employee Friendly,79262.32,3.413717,1543.0,717.0,97.82,100.0,0.0,100.0,100.0,452,246,246,492,60,False,False,True,True,True
+Fairness Focused,79208.56,3.409292,1541.0,719.0,97.82,100.0,0.0,100.0,100.0,452,225,225,450,59,False,False,False,True,True

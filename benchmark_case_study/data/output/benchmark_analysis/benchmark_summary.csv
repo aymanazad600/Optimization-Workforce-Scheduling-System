@@ -1,0 +1,10 @@
+metric,value
+Total minimum demand hours,302.0
+Total preferred demand hours,302.0
+Total employee minimum workload hours,302.0
+Total employee maximum workload hours,380.0
+Maximum capacity minus minimum demand hours,78.0
+Maximum capacity minus preferred demand hours,78.0
+Minimum demand minus minimum workload hours,0.0
+Peak simultaneous minimum staff,2
+Peak simultaneous preferred staff,2

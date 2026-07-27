@@ -1,0 +1,61 @@
+employee_id,employee_name,primary_role,contract_type,baseline_hours,baseline_shift_count,baseline_overtime_hours,baseline_average_preference,optimized_hours,optimized_shift_count,optimized_overtime_hours,optimized_average_preference,minimum_target_hours,baseline_meets_minimum,optimized_meets_minimum,hour_change,preference_score_change
+EMP_006,Jamie Hall,Retail Associate,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_009,Robin Clark,Retail Associate,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_010,Sam Brown,Retail Associate,Full-Time,64.0,8,0.0,3.0,72.0,9,0.0,3.0,64,True,True,8.0,0.0
+EMP_013,Alex Brown,Retail Associate,Full-Time,64.0,8,0.0,3.0,72.0,9,0.0,3.0,64,True,True,8.0,0.0
+EMP_015,Jamie Scott,Retail Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_021,Sam King,Retail Associate,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_024,Cameron Scott,Retail Associate,Full-Time,64.0,8,0.0,3.0,64.0,8,0.0,3.0,64,True,True,0.0,0.0
+EMP_029,Avery Anderson,Retail Associate,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_031,Taylor Scott,Retail Associate,Full-Time,64.0,8,0.0,3.0,72.0,9,0.0,3.0,64,True,True,8.0,0.0
+EMP_034,Cameron Scott,Retail Associate,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_037,Quinn Scott,Retail Associate,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_004,Skyler Moore,Security Guard,Full-Time,72.0,9,0.0,3.111111111111111,64.0,8,0.0,4.0,64,True,True,-8.0,0.8888888888888888
+EMP_005,Avery Wright,Security Guard,Full-Time,72.0,9,0.0,2.6666666666666665,64.0,8,0.0,2.875,64,True,True,-8.0,0.20833333333333348
+EMP_011,Blake King,Security Guard,Full-Time,64.0,8,0.0,3.0,64.0,8,0.0,2.625,64,True,True,0.0,-0.375
+EMP_017,Rowan Lee,Security Guard,Full-Time,64.0,8,0.0,4.0,72.0,9,0.0,4.0,64,True,True,8.0,0.0
+EMP_022,Taylor Martin,Security Guard,Full-Time,64.0,8,0.0,3.75,64.0,8,0.0,4.0,64,True,True,0.0,0.25
+EMP_051,Drew Taylor,Security Guard,Full-Time,72.0,9,0.0,3.6666666666666665,72.0,9,0.0,3.5555555555555554,64,True,True,0.0,-0.11111111111111116
+EMP_054,Jordan Lee,Security Guard,Full-Time,64.0,8,0.0,2.875,72.0,9,0.0,3.0,64,True,True,8.0,0.125
+EMP_055,Skyler Clark,Security Guard,Full-Time,72.0,9,0.0,2.7777777777777777,64.0,8,0.0,2.375,64,True,True,-8.0,-0.4027777777777777
+EMP_056,Reese Martin,Security Guard,Full-Time,64.0,8,0.0,3.0,72.0,9,0.0,2.3333333333333335,64,True,True,8.0,-0.6666666666666665
+EMP_058,Casey Wilson,Security Guard,Full-Time,64.0,8,0.0,2.75,64.0,8,0.0,3.0,64,True,True,0.0,0.25
+EMP_003,Cameron Young,Supervisor,Full-Time,64.0,8,0.0,3.0,72.0,9,0.0,3.0,64,True,True,8.0,0.0
+EMP_008,Jordan Wright,Supervisor,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_023,Avery Wilson,Supervisor,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_030,Alex Martin,Supervisor,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_040,Robin Wright,Supervisor,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_043,Morgan Scott,Supervisor,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_049,Parker King,Supervisor,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_052,Skyler Moore,Supervisor,Full-Time,72.0,9,0.0,3.0,64.0,8,0.0,3.0,64,True,True,-8.0,0.0
+EMP_001,Emerson Scott,Warehouse Associate,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_012,Casey Thomas,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_014,Taylor King,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_016,Skyler Scott,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_019,Avery King,Warehouse Associate,Full-Time,80.0,10,0.0,4.0,80.0,10,0.0,4.0,64,True,True,0.0,0.0
+EMP_025,Casey Taylor,Warehouse Associate,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_028,Emerson Brown,Warehouse Associate,Full-Time,72.0,9,0.0,4.0,72.0,9,0.0,4.0,64,True,True,0.0,0.0
+EMP_033,Cameron Anderson,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_035,Riley Young,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_042,Quinn Hall,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_046,Quinn Moore,Warehouse Associate,Full-Time,80.0,10,0.0,4.0,72.0,9,0.0,4.0,64,True,True,-8.0,0.0
+EMP_050,Taylor Anderson,Warehouse Associate,Full-Time,72.0,9,0.0,3.0,72.0,9,0.0,3.0,64,True,True,0.0,0.0
+EMP_002,Taylor Wright,Retail Associate,Part-Time,40.0,5,0.0,4.2,40.0,5,0.0,4.8,40,True,True,0.0,0.5999999999999996
+EMP_018,Jordan Wright,Retail Associate,Part-Time,40.0,5,0.0,3.2,40.0,5,0.0,3.8,40,True,True,0.0,0.5999999999999996
+EMP_026,Jordan Smith,Retail Associate,Part-Time,40.0,5,4.0,4.2,40.0,5,0.0,4.4,40,True,True,0.0,0.20000000000000018
+EMP_032,Hayden Anderson,Retail Associate,Part-Time,32.0,4,0.0,4.25,40.0,5,0.0,4.8,40,False,True,8.0,0.5499999999999998
+EMP_039,Riley Young,Retail Associate,Part-Time,32.0,4,0.0,3.0,40.0,5,0.0,3.6,40,False,True,8.0,0.6000000000000001
+EMP_045,Cameron Smith,Retail Associate,Part-Time,40.0,5,0.0,4.2,40.0,5,0.0,4.6,40,True,True,0.0,0.39999999999999947
+EMP_048,Robin Hall,Retail Associate,Part-Time,40.0,5,0.0,4.2,40.0,5,0.0,4.6,40,True,True,0.0,0.39999999999999947
+EMP_020,Parker Moore,Security Guard,Part-Time,40.0,5,0.0,2.4,40.0,5,0.0,3.0,40,True,True,0.0,0.6000000000000001
+EMP_027,Taylor Clark,Security Guard,Part-Time,40.0,5,0.0,3.4,40.0,5,0.0,4.8,40,True,True,0.0,1.4
+EMP_036,Hayden Smith,Security Guard,Part-Time,40.0,5,0.0,2.6,40.0,5,0.0,3.2,40,True,True,0.0,0.6000000000000001
+EMP_041,Avery Smith,Security Guard,Part-Time,40.0,5,0.0,2.8,40.0,5,0.0,3.4,40,True,True,0.0,0.6000000000000001
+EMP_044,Quinn Young,Security Guard,Part-Time,40.0,5,0.0,3.0,40.0,5,0.0,3.6,40,True,True,0.0,0.6000000000000001
+EMP_047,Blake Anderson,Security Guard,Part-Time,40.0,5,0.0,2.8,40.0,5,0.0,3.2,40,True,True,0.0,0.40000000000000036
+EMP_053,Morgan King,Security Guard,Part-Time,40.0,5,0.0,2.8,40.0,5,0.0,3.6,40,True,True,0.0,0.8000000000000003
+EMP_059,Hayden Martin,Security Guard,Part-Time,40.0,5,0.0,4.0,40.0,5,0.0,4.4,40,True,True,0.0,0.40000000000000036
+EMP_007,Rowan Moore,Supervisor,Part-Time,40.0,5,0.0,3.6,40.0,5,0.0,3.6,40,True,True,0.0,0.0
+EMP_038,Emerson Young,Warehouse Associate,Part-Time,32.0,4,0.0,3.75,40.0,5,0.0,3.6,40,False,True,8.0,-0.1499999999999999
+EMP_057,Avery Anderson,Warehouse Associate,Part-Time,40.0,5,0.0,3.8,40.0,5,0.0,3.8,40,True,True,0.0,0.0
+EMP_060,Rowan Moore,Warehouse Associate,Part-Time,40.0,5,0.0,3.6,40.0,5,0.0,3.8,40,True,True,0.0,0.19999999999999973

@@ -1,0 +1,5 @@
+schedule_type,contract_type,employee_count,average_hours,median_hours,minimum_hours,maximum_hours,standard_deviation_hours,employees_meeting_minimum,minimum_success_rate
+Baseline,Full-Time,41,70.24,72.0,64.0,80.0,4.15,41,100.0
+Baseline,Part-Time,19,38.74,40.0,32.0,40.0,2.92,16,84.21
+Optimized,Full-Time,41,69.66,72.0,64.0,80.0,4.05,41,100.0
+Optimized,Part-Time,19,40.0,40.0,40.0,40.0,0.0,19,100.0

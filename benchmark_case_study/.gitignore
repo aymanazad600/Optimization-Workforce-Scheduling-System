@@ -1,0 +1,21 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache and tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Operating system
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Current replaceable solver output
+data/output/benchmark_solution/
+
+# Final preserved outputs remain tracked
+!data/output/benchmark_solution_optimal_0/

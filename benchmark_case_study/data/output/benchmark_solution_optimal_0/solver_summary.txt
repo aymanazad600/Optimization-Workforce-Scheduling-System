@@ -1,0 +1,10 @@
+OFFICIAL BENCHMARK SOLVER SUMMARY
+========================================
+Status: OPTIMAL
+Runtime seconds: 1215.307
+Solutions observed: 74
+Conflicts: 207249
+Branches: 3673179
+Wall time seconds: 1909.019
+Objective value: 0
+Best objective bound: 0

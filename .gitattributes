@@ -1,0 +1,2 @@
+benchmark_case_study/data/raw/*.xml -whitespace
+benchmark_case_study/data/raw/*.ros -whitespace

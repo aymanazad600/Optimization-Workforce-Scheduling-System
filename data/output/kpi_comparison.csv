@@ -1,0 +1,10 @@
+metric,display_name,baseline_value,optimized_value,absolute_change,percent_change,direction,improvement_value,interpretation
+total_labor_cost,Total Labour Cost,79411.8,79208.56,-203.24,-0.26,lower,203.24,Improved
+total_overtime_hours,Total Overtime Hours,4.0,0.0,-4.0,-100.0,lower,4.0,Improved
+coverage_rate,Coverage Rate,100.0,100.0,0.0,0.0,higher,0.0,Unchanged
+understaffed_shifts,Understaffed Shifts,0.0,0.0,0.0,0.0,lower,0.0,Unchanged
+average_preference_score,Average Preference Score,3.31,3.41,0.1,3.02,higher,0.1,Improved
+fairness_score,Contract-Group Fairness Score,97.08,97.82,0.74,0.76,higher,0.74,Improved
+full_time_minimum_success_rate,Full-Time Minimum Success Rate,100.0,100.0,0.0,0.0,higher,0.0,Unchanged
+part_time_minimum_success_rate,Part-Time Minimum Success Rate,84.21,100.0,15.79,18.75,higher,15.79,Improved
+runtime_seconds,Runtime Seconds,1.6437,2.8567,1.213,73.8,informational,0.0,Informational

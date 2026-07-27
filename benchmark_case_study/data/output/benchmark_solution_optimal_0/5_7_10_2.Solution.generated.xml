@@ -1,0 +1,818 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Solution xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Solution.xsd">
+	<ProblemFile>../../raw/5_7_10_2.ros</ProblemFile>
+	<Penalty>0</Penalty>
+	<TimeStamp>2026-07-23T14:59:40</TimeStamp>
+	<Author>Ayman Azad</Author>
+	<Reference>OR-Tools CP-SAT benchmark scheduling study</Reference>
+	<Machine>Generated locally with Python and OR-Tools</Machine>
+	<SolveTime>0.00:00:00</SolveTime>
+	<Employee ID="1">
+		<Shift>
+			<Day>0</Day>
+			<Start>15:45:00</Start>
+			<Task WorkLength="390">
+				<ID>1</ID>
+				<Length>390</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>2</Day>
+			<Start>10:00:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="315">
+				<ID>1</ID>
+				<Length>315</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>3</Day>
+			<Start>22:00:00</Start>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="315">
+				<ID>1</ID>
+				<Length>315</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>00:00:00</Start>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="2">
+		<Shift>
+			<Day>2</Day>
+			<Start>00:00:00</Start>
+			<Task WorkLength="285">
+				<ID>2</ID>
+				<Length>285</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="180">
+				<ID>2</ID>
+				<Length>180</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>3</Day>
+			<Start>08:15:00</Start>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>1</ID>
+				<Length>150</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="135">
+				<ID>2</ID>
+				<Length>135</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>4</Day>
+			<Start>16:00:00</Start>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="210">
+				<ID>1</ID>
+				<Length>210</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>15:00:00</Start>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="135">
+				<ID>1</ID>
+				<Length>135</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="3">
+		<Shift>
+			<Day>1</Day>
+			<Start>07:00:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>2</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="165">
+				<ID>1</ID>
+				<Length>165</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>2</Day>
+			<Start>07:45:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="135">
+				<ID>2</ID>
+				<Length>135</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="180">
+				<ID>2</ID>
+				<Length>180</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>4</Day>
+			<Start>14:30:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="210">
+				<ID>2</ID>
+				<Length>210</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>6</Day>
+			<Start>09:30:00</Start>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="165">
+				<ID>1</ID>
+				<Length>165</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="4">
+		<Shift>
+			<Day>1</Day>
+			<Start>00:00:00</Start>
+			<Task WorkLength="165">
+				<ID>1</ID>
+				<Length>165</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>1</ID>
+				<Length>150</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>2</Day>
+			<Start>22:15:00</Start>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>4</Day>
+			<Start>23:45:00</Start>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>23:45:00</Start>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>1</ID>
+				<Length>150</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="5">
+		<Shift>
+			<Day>1</Day>
+			<Start>08:30:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>2</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="165">
+				<ID>2</ID>
+				<Length>165</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>07:30:00</Start>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="270">
+				<ID>2</ID>
+				<Length>270</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="6">
+		<Shift>
+			<Day>2</Day>
+			<Start>22:15:00</Start>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>1</ID>
+				<Length>150</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>3</Day>
+			<Start>22:15:00</Start>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="375">
+				<ID>2</ID>
+				<Length>375</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>16:45:00</Start>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="135">
+				<ID>2</ID>
+				<Length>135</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>6</Day>
+			<Start>16:15:00</Start>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="7">
+		<Shift>
+			<Day>0</Day>
+			<Start>06:30:00</Start>
+			<Task WorkLength="315">
+				<ID>1</ID>
+				<Length>315</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>2</ID>
+				<Length>120</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>4</Day>
+			<Start>07:00:00</Start>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>5</Day>
+			<Start>08:30:00</Start>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="270">
+				<ID>1</ID>
+				<Length>270</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>6</Day>
+			<Start>09:45:00</Start>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="225">
+				<ID>2</ID>
+				<Length>225</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="8">
+		<Shift>
+			<Day>0</Day>
+			<Start>09:00:00</Start>
+			<Task WorkLength="165">
+				<ID>2</ID>
+				<Length>165</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>1</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="195">
+				<ID>2</ID>
+				<Length>195</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>3</Day>
+			<Start>14:00:00</Start>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="360">
+				<ID>1</ID>
+				<Length>360</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="9">
+		<Shift>
+			<Day>1</Day>
+			<Start>16:45:00</Start>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="345">
+				<ID>1</ID>
+				<Length>345</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>3</Day>
+			<Start>07:15:00</Start>
+			<Task WorkLength="180">
+				<ID>2</ID>
+				<Length>180</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>1</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>2</ID>
+				<Length>150</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>6</Day>
+			<Start>20:00:00</Start>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="465">
+				<ID>1</ID>
+				<Length>465</Length>
+			</Task>
+		</Shift>
+	</Employee>
+	<Employee ID="10">
+		<Shift>
+			<Day>0</Day>
+			<Start>22:15:00</Start>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="165">
+				<ID>2</ID>
+				<Length>165</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="150">
+				<ID>2</ID>
+				<Length>150</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>1</Day>
+			<Start>22:15:00</Start>
+			<Task WorkLength="105">
+				<ID>2</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="285">
+				<ID>1</ID>
+				<Length>285</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>4</Day>
+			<Start>07:15:00</Start>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="120">
+				<ID>2</ID>
+				<Length>120</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>1</ID>
+				<Length>60</Length>
+			</Task>
+			<Task WorkLength="60">
+				<ID>2</ID>
+				<Length>60</Length>
+			</Task>
+		</Shift>
+		<Shift>
+			<Day>6</Day>
+			<Start>00:00:00</Start>
+			<Task WorkLength="90">
+				<ID>2</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="90">
+				<ID>1</ID>
+				<Length>90</Length>
+			</Task>
+			<Task WorkLength="75">
+				<ID>2</ID>
+				<Length>75</Length>
+			</Task>
+			<Task WorkLength="105">
+				<ID>1</ID>
+				<Length>105</Length>
+			</Task>
+			<Task WorkLength="210">
+				<ID>2</ID>
+				<Length>210</Length>
+			</Task>
+		</Shift>
+	</Employee>
+</Solution>

@@ -1,0 +1,14 @@
+metric,value,unit
+Benchmark instance,5_7_10_2,
+Employees,10,employees
+Tasks,2,tasks
+Planning horizon,7,days
+Optimal shifts,35,shifts
+Required hours,302.0,hours
+Assigned hours,302.0,hours
+Optimal objective,0,penalty
+Coverage shortage intervals,0,task intervals
+Coverage excess intervals,0,task intervals
+Solver status,OPTIMAL,
+Independent verification,PASS,
+RosterViewer penalty,0,penalty

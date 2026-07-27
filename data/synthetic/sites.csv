@@ -1,0 +1,5 @@
+site_id,site_name,site_type,location,operating_hours,risk_level,weekend_demand_level
+SITE_001,Downtown Security Tower,Security,Downtown,24/7,High,High
+SITE_002,Harbour Retail Center,Retail,Harbour District,08:00-22:00,Medium,High
+SITE_003,Northside Warehouse,Warehouse,Northside Industrial Park,06:00-22:00,Medium,Medium
+SITE_004,Campus Facility Services,Facility,Campus Area,07:00-23:00,Low,Low

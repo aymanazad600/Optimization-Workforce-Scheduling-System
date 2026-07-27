@@ -1,0 +1,3 @@
+schedule_type,method,total_labor_cost,total_overtime_hours,coverage_rate,understaffed_shifts,average_preference_score,fairness_score,full_time_minimum_success_rate,part_time_minimum_success_rate,runtime_seconds
+Baseline,Operational greedy heuristic,79411.8,4.0,100.0,0,3.31,97.08,100.0,84.21,1.6437
+Optimized,Lexicographic CP-SAT,79208.56,0.0,100.0,0,3.41,97.82,100.0,100.0,2.8567

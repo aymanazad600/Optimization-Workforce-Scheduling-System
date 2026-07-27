@@ -1,0 +1,17 @@
+schedule_type,primary_role,contract_type,employee_count,total_scheduled_hours,average_hours,minimum_hours,maximum_hours,employees_meeting_minimum,total_overtime_hours,average_preference_score,employees_below_minimum,minimum_success_rate
+Baseline,Retail Associate,Full-Time,11,760.0,69.09,64.0,72.0,11,0.0,3.09,0,100.0
+Baseline,Retail Associate,Part-Time,7,264.0,37.71,32.0,40.0,5,4.0,3.89,2,71.43
+Baseline,Security Guard,Full-Time,10,672.0,67.2,64.0,72.0,10,0.0,3.16,0,100.0
+Baseline,Security Guard,Part-Time,8,320.0,40.0,40.0,40.0,8,0.0,2.98,0,100.0
+Baseline,Supervisor,Full-Time,8,568.0,71.0,64.0,72.0,8,0.0,3.38,0,100.0
+Baseline,Supervisor,Part-Time,1,40.0,40.0,40.0,40.0,1,0.0,3.6,0,100.0
+Baseline,Warehouse Associate,Full-Time,12,880.0,73.33,72.0,80.0,12,0.0,3.42,0,100.0
+Baseline,Warehouse Associate,Part-Time,3,112.0,37.33,32.0,40.0,2,0.0,3.72,1,66.67
+Optimized,Retail Associate,Full-Time,11,744.0,67.64,64.0,72.0,11,0.0,3.09,0,100.0
+Optimized,Retail Associate,Part-Time,7,280.0,40.0,40.0,40.0,7,0.0,4.37,0,100.0
+Optimized,Security Guard,Full-Time,10,672.0,67.2,64.0,72.0,10,0.0,3.18,0,100.0
+Optimized,Security Guard,Part-Time,8,320.0,40.0,40.0,40.0,8,0.0,3.65,0,100.0
+Optimized,Supervisor,Full-Time,8,568.0,71.0,64.0,72.0,8,0.0,3.38,0,100.0
+Optimized,Supervisor,Part-Time,1,40.0,40.0,40.0,40.0,1,0.0,3.6,0,100.0
+Optimized,Warehouse Associate,Full-Time,12,872.0,72.67,72.0,80.0,12,0.0,3.42,0,100.0
+Optimized,Warehouse Associate,Part-Time,3,120.0,40.0,40.0,40.0,3,0.0,3.73,0,100.0

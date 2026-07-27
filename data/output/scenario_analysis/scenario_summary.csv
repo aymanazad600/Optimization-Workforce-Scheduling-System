@@ -1,0 +1,5 @@
+scenario_name,preference_weight,skill_gap_weight,group_fairness_weight,total_labor_cost,total_overtime_hours,coverage_rate,understaffed_shifts,average_preference_score,fairness_score,solver_runtime_seconds,solver_status,best_full_time_hours,minimum_overtime_hours,full_time_average_hours,full_time_minimum_hours,full_time_maximum_hours,full_time_minimum_success_rate,part_time_average_hours,part_time_minimum_hours,part_time_maximum_hours,part_time_minimum_success_rate,cost_rank,preference_rank,fairness_rank,all_protected_rules_pass
+Balanced,20,5,1,79208.56,0.0,100.0,0,3.41,97.82,3.3671,OPTIMAL,2856,0,69.66,64.0,80.0,100.0,40.0,40.0,40.0,100.0,2,1,1,True
+Cost Focused,5,2,1,79199.84,0.0,100.0,0,3.41,97.82,3.4837,OPTIMAL,2856,0,69.66,64.0,80.0,100.0,40.0,40.0,40.0,100.0,1,1,1,True
+Employee Friendly,50,5,3,79262.32,0.0,100.0,0,3.41,97.82,3.0949,OPTIMAL,2856,0,69.66,64.0,80.0,100.0,40.0,40.0,40.0,100.0,4,1,1,True
+Fairness Focused,15,3,10,79208.56,0.0,100.0,0,3.41,97.82,3.0525,OPTIMAL,2856,0,69.66,64.0,80.0,100.0,40.0,40.0,40.0,100.0,2,1,1,True

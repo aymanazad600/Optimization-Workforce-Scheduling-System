@@ -1,0 +1,453 @@
+scenario_name,schedule_type,shift_id,employee_id,employee_name,contract_type,site_id,date,day_of_week,shift_type,start_time,end_time,required_role,required_skill,assigned_hours,assignment_cost,overtime_hours,preference_score,week_number
+Employee Friendly,Optimized,SHIFT_0007,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0015,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-04,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0024,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-05,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0033,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-06,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0070,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0079,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0088,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0096,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-13,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0105,EMP_001,Emerson Scott,Full-Time,SITE_003,2026-08-14,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0050,EMP_002,Taylor Wright,Part-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,150.24,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_002,Taylor Wright,Part-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,150.24,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0094,EMP_002,Taylor Wright,Part-Time,SITE_002,2026-08-13,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,150.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0113,EMP_002,Taylor Wright,Part-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,150.24,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_002,Taylor Wright,Part-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,150.24,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0008,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-03,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0017,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-04,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0026,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-05,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0036,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-06,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,222.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0062,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-09,Sunday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0072,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-10,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,222.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0080,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-11,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0107,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-14,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,222.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0117,EMP_003,Cameron Young,Full-Time,SITE_004,2026-08-15,Saturday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,222.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0002,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-03,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,190.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0010,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-04,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,190.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0029,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-06,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,190.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0038,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-07,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,190.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0064,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-10,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,190.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0082,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-12,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,190.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0100,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-14,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,190.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0110,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-15,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,190.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0119,EMP_004,Skyler Moore,Full-Time,SITE_001,2026-08-16,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,190.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0001,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-03,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0012,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-04,Tuesday,Night,23:00,07:00,Security Guard,Security License,8.0,169.28,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0021,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-05,Wednesday,Night,23:00,07:00,Security Guard,Security License,8.0,169.28,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0048,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-08,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,169.28,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0056,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-09,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,169.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0065,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-10,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,169.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0073,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-11,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0118,EMP_005,Avery Wright,Full-Time,SITE_001,2026-08-16,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0005,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-03,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0014,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-04,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0041,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-07,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0068,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-10,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0086,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-12,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0094,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-13,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0103,EMP_006,Jamie Hall,Full-Time,SITE_002,2026-08-14,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0018,EMP_007,Rowan Moore,Part-Time,SITE_004,2026-08-04,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,198.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0053,EMP_007,Rowan Moore,Part-Time,SITE_004,2026-08-08,Saturday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,198.0,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0099,EMP_007,Rowan Moore,Part-Time,SITE_004,2026-08-13,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,198.0,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0116,EMP_007,Rowan Moore,Part-Time,SITE_004,2026-08-15,Saturday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,198.0,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0125,EMP_007,Rowan Moore,Part-Time,SITE_004,2026-08-16,Sunday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,198.0,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0008,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-03,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,194.24,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0035,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-06,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,194.24,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0045,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-07,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,194.24,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0063,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-09,Sunday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,194.24,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0072,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-10,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,194.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0081,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-11,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,194.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0089,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-12,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,194.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0108,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-14,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,194.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0116,EMP_008,Jordan Wright,Full-Time,SITE_004,2026-08-15,Saturday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,194.24,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0005,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-03,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0032,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-06,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0067,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-10,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0086,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-12,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0094,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-13,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0103,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-14,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0113,EMP_009,Robin Clark,Full-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,177.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0005,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-03,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0014,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-04,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0040,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-07,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0050,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0068,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-10,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0076,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-11,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0086,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-12,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_010,Sam Brown,Full-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,148.32,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0019,EMP_011,Blake King,Full-Time,SITE_001,2026-08-05,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,179.36,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0028,EMP_011,Blake King,Full-Time,SITE_001,2026-08-06,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,179.36,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0047,EMP_011,Blake King,Full-Time,SITE_001,2026-08-08,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,179.36,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0057,EMP_011,Blake King,Full-Time,SITE_001,2026-08-09,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,179.36,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0074,EMP_011,Blake King,Full-Time,SITE_001,2026-08-11,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,179.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0083,EMP_011,Blake King,Full-Time,SITE_001,2026-08-12,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,179.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0092,EMP_011,Blake King,Full-Time,SITE_001,2026-08-13,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,179.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0100,EMP_011,Blake King,Full-Time,SITE_001,2026-08-14,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,179.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0006,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-03,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0016,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0025,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0034,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0043,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0087,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-12,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0097,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0114,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-15,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0123,EMP_012,Casey Thomas,Full-Time,SITE_003,2026-08-16,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,187.76,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0022,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-05,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0031,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-06,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0040,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-07,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0076,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-11,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0085,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-12,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0095,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-13,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_013,Alex Brown,Full-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,140.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0033,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-06,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0042,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-07,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0051,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-08,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0061,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-09,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0069,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-10,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0078,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-11,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0088,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0096,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-13,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0105,EMP_014,Taylor King,Full-Time,SITE_003,2026-08-14,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,181.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0013,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-04,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0023,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-05,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0032,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-06,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0040,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-07,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0076,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-11,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0085,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-12,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0104,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-14,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_015,Jamie Scott,Full-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,139.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0007,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0015,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-04,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0024,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-05,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0034,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0043,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0070,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0079,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0105,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-14,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0114,EMP_016,Skyler Scott,Full-Time,SITE_003,2026-08-15,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,152.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0001,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-03,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,160.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0011,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-04,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0020,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-05,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0029,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-06,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0037,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-07,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,160.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0074,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-11,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0083,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-12,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0101,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-14,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0119,EMP_017,Rowan Lee,Full-Time,SITE_001,2026-08-16,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,160.96,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0050,EMP_018,Jordan Wright,Part-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,154.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_018,Jordan Wright,Part-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,154.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0094,EMP_018,Jordan Wright,Part-Time,SITE_002,2026-08-13,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,154.16,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0113,EMP_018,Jordan Wright,Part-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,154.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_018,Jordan Wright,Part-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,154.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0006,EMP_019,Avery King,Full-Time,SITE_003,2026-08-03,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0015,EMP_019,Avery King,Full-Time,SITE_003,2026-08-04,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0024,EMP_019,Avery King,Full-Time,SITE_003,2026-08-05,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0051,EMP_019,Avery King,Full-Time,SITE_003,2026-08-08,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0060,EMP_019,Avery King,Full-Time,SITE_003,2026-08-09,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0079,EMP_019,Avery King,Full-Time,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0088,EMP_019,Avery King,Full-Time,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0097,EMP_019,Avery King,Full-Time,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0106,EMP_019,Avery King,Full-Time,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0124,EMP_019,Avery King,Full-Time,SITE_003,2026-08-16,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,144.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0039,EMP_020,Parker Moore,Part-Time,SITE_001,2026-08-07,Friday,Night,23:00,07:00,Security Guard,Security License,8.0,178.8,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0048,EMP_020,Parker Moore,Part-Time,SITE_001,2026-08-08,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,178.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0056,EMP_020,Parker Moore,Part-Time,SITE_001,2026-08-09,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,178.8,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0093,EMP_020,Parker Moore,Part-Time,SITE_001,2026-08-13,Thursday,Night,23:00,07:00,Security Guard,Security License,8.0,178.8,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0118,EMP_020,Parker Moore,Part-Time,SITE_001,2026-08-16,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,178.8,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0014,EMP_021,Sam King,Full-Time,SITE_002,2026-08-04,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0022,EMP_021,Sam King,Full-Time,SITE_002,2026-08-05,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0032,EMP_021,Sam King,Full-Time,SITE_002,2026-08-06,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0050,EMP_021,Sam King,Full-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_021,Sam King,Full-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0067,EMP_021,Sam King,Full-Time,SITE_002,2026-08-10,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0077,EMP_021,Sam King,Full-Time,SITE_002,2026-08-11,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0104,EMP_021,Sam King,Full-Time,SITE_002,2026-08-14,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_021,Sam King,Full-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,146.56,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0002,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-03,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0011,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-04,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0037,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-07,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,183.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0047,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-08,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0056,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-09,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0065,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-10,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0092,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-13,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0101,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-14,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0110,EMP_022,Taylor Martin,Full-Time,SITE_001,2026-08-15,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,183.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0009,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-03,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0036,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-06,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0044,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-07,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,205.92,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0063,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-09,Sunday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0081,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-11,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0090,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-12,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0098,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-13,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,205.92,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0108,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-14,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,205.92,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0125,EMP_023,Avery Wilson,Full-Time,SITE_004,2026-08-16,Sunday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,205.92,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0004,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-03,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0023,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-05,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0031,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-06,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0050,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0067,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-10,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0085,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-12,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0103,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-14,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_024,Cameron Scott,Full-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,167.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0006,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-03,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0016,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0025,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0033,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-06,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0069,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-10,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0078,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-11,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0088,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0096,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-13,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0105,EMP_025,Casey Taylor,Full-Time,SITE_003,2026-08-14,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0004,EMP_026,Jordan Smith,Part-Time,SITE_002,2026-08-03,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,174.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0013,EMP_026,Jordan Smith,Part-Time,SITE_002,2026-08-04,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,174.16,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0059,EMP_026,Jordan Smith,Part-Time,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,174.16,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0095,EMP_026,Jordan Smith,Part-Time,SITE_002,2026-08-13,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,174.16,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_026,Jordan Smith,Part-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,174.16,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0038,EMP_027,Taylor Clark,Part-Time,SITE_001,2026-08-07,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,181.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0047,EMP_027,Taylor Clark,Part-Time,SITE_001,2026-08-08,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,181.36,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0056,EMP_027,Taylor Clark,Part-Time,SITE_001,2026-08-09,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,181.36,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0109,EMP_027,Taylor Clark,Part-Time,SITE_001,2026-08-15,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,181.36,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0118,EMP_027,Taylor Clark,Part-Time,SITE_001,2026-08-16,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,181.36,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0007,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0015,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-04,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0025,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0043,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0061,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-09,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0070,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0079,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0097,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0106,EMP_028,Emerson Brown,Full-Time,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,184.48,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0014,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-04,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0022,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-05,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0032,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-06,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0041,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-07,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0068,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-10,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0076,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-11,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_029,Avery Anderson,Full-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,155.2,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0018,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-04,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,188.72,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0027,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-05,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,188.72,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0035,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-06,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,188.72,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0054,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-08,Saturday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,188.72,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0071,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-10,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,188.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0081,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-11,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,188.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0089,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-12,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,188.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0098,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-13,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,188.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0126,EMP_030,Alex Martin,Full-Time,SITE_004,2026-08-16,Sunday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,188.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0004,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-03,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0013,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-04,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0041,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-07,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0067,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-10,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0085,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-12,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0104,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-14,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_031,Taylor Scott,Full-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,137.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0023,EMP_032,Hayden Anderson,Part-Time,SITE_002,2026-08-05,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,141.52,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_032,Hayden Anderson,Part-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,141.52,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_032,Hayden Anderson,Part-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,141.52,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0113,EMP_032,Hayden Anderson,Part-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,141.52,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0122,EMP_032,Hayden Anderson,Part-Time,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,141.52,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0007,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0015,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-04,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0034,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0042,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-07,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0070,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0078,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-11,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0088,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0097,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0105,EMP_033,Cameron Anderson,Full-Time,SITE_003,2026-08-14,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,168.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0005,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-03,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0041,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-07,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0068,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-10,Monday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0077,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-11,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0095,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-13,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0103,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-14,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0113,EMP_034,Cameron Scott,Full-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,168.56,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0006,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-03,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0016,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0024,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-05,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0033,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-06,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0043,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0078,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-11,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0087,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-12,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0106,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0115,EMP_035,Riley Young,Full-Time,SITE_003,2026-08-15,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,175.12,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0021,EMP_036,Hayden Smith,Part-Time,SITE_001,2026-08-05,Wednesday,Night,23:00,07:00,Security Guard,Security License,8.0,153.36,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0046,EMP_036,Hayden Smith,Part-Time,SITE_001,2026-08-08,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,153.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0055,EMP_036,Hayden Smith,Part-Time,SITE_001,2026-08-09,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,153.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0111,EMP_036,Hayden Smith,Part-Time,SITE_001,2026-08-15,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,153.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0120,EMP_036,Hayden Smith,Part-Time,SITE_001,2026-08-16,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,153.36,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0004,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-03,Monday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0023,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-05,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0031,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-06,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0040,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-07,Friday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0077,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-11,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0095,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-13,Thursday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_037,Quinn Scott,Full-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,175.28,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0042,EMP_038,Emerson Young,Part-Time,SITE_003,2026-08-07,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,202.08,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0052,EMP_038,Emerson Young,Part-Time,SITE_003,2026-08-08,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,202.08,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0069,EMP_038,Emerson Young,Part-Time,SITE_003,2026-08-10,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,202.08,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0115,EMP_038,Emerson Young,Part-Time,SITE_003,2026-08-15,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,202.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0123,EMP_038,Emerson Young,Part-Time,SITE_003,2026-08-16,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,202.08,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0022,EMP_039,Riley Young,Part-Time,SITE_002,2026-08-05,Wednesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,163.12,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0058,EMP_039,Riley Young,Part-Time,SITE_002,2026-08-09,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,163.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0104,EMP_039,Riley Young,Part-Time,SITE_002,2026-08-14,Friday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,163.12,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0113,EMP_039,Riley Young,Part-Time,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,163.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_039,Riley Young,Part-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,163.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0008,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-03,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0017,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-04,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0027,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-05,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,196.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0044,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-07,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0062,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-09,Sunday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0071,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-10,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0089,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-12,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0107,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-14,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,196.8,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0126,EMP_040,Robin Wright,Full-Time,SITE_004,2026-08-16,Sunday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,196.8,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0048,EMP_041,Avery Smith,Part-Time,SITE_001,2026-08-08,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,171.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0057,EMP_041,Avery Smith,Part-Time,SITE_001,2026-08-09,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,171.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0084,EMP_041,Avery Smith,Part-Time,SITE_001,2026-08-12,Wednesday,Night,23:00,07:00,Security Guard,Security License,8.0,171.68,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0111,EMP_041,Avery Smith,Part-Time,SITE_001,2026-08-15,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,171.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0120,EMP_041,Avery Smith,Part-Time,SITE_001,2026-08-16,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,171.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0006,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-03,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0016,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0024,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-05,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0034,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0042,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-07,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0069,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-10,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0087,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-12,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0096,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-13,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0106,EMP_042,Quinn Hall,Full-Time,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,191.04,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0018,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-04,Tuesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,245.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0027,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-05,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,245.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0035,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-06,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,245.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0044,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-07,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,245.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0054,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-08,Saturday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,245.6,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0071,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-10,Monday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,245.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0080,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-11,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,245.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0098,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-13,Thursday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,245.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0117,EMP_043,Morgan Scott,Full-Time,SITE_004,2026-08-15,Saturday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,245.6,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0046,EMP_044,Quinn Young,Part-Time,SITE_001,2026-08-08,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,194.8,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0055,EMP_044,Quinn Young,Part-Time,SITE_001,2026-08-09,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,194.8,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0082,EMP_044,Quinn Young,Part-Time,SITE_001,2026-08-12,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,194.8,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0109,EMP_044,Quinn Young,Part-Time,SITE_001,2026-08-15,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,194.8,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0119,EMP_044,Quinn Young,Part-Time,SITE_001,2026-08-16,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,194.8,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0031,EMP_045,Cameron Smith,Part-Time,SITE_002,2026-08-06,Thursday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,162.4,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0050,EMP_045,Cameron Smith,Part-Time,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,162.4,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0077,EMP_045,Cameron Smith,Part-Time,SITE_002,2026-08-11,Tuesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,162.4,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_045,Cameron Smith,Part-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,162.4,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_045,Cameron Smith,Part-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,162.4,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0007,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0016,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0034,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0043,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0060,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-09,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0079,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0087,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-12,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0097,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0124,EMP_046,Quinn Moore,Full-Time,SITE_003,2026-08-16,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,179.12,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0019,EMP_047,Blake Anderson,Part-Time,SITE_001,2026-08-05,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0055,EMP_047,Blake Anderson,Part-Time,SITE_001,2026-08-09,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0093,EMP_047,Blake Anderson,Part-Time,SITE_001,2026-08-13,Thursday,Night,23:00,07:00,Security Guard,Security License,8.0,169.28,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0109,EMP_047,Blake Anderson,Part-Time,SITE_001,2026-08-15,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0118,EMP_047,Blake Anderson,Part-Time,SITE_001,2026-08-16,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,169.28,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0013,EMP_048,Robin Hall,Part-Time,SITE_002,2026-08-04,Tuesday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,160.32,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0049,EMP_048,Robin Hall,Part-Time,SITE_002,2026-08-08,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,160.32,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0086,EMP_048,Robin Hall,Part-Time,SITE_002,2026-08-12,Wednesday,Evening,15:00,23:00,Retail Associate,Customer Service,8.0,160.32,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0112,EMP_048,Robin Hall,Part-Time,SITE_002,2026-08-15,Saturday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,160.32,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0121,EMP_048,Robin Hall,Part-Time,SITE_002,2026-08-16,Sunday,Morning,07:00,15:00,Retail Associate,Customer Service,8.0,160.32,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0009,EMP_049,Parker King,Full-Time,SITE_004,2026-08-03,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0026,EMP_049,Parker King,Full-Time,SITE_004,2026-08-05,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,213.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0036,EMP_049,Parker King,Full-Time,SITE_004,2026-08-06,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0045,EMP_049,Parker King,Full-Time,SITE_004,2026-08-07,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0053,EMP_049,Parker King,Full-Time,SITE_004,2026-08-08,Saturday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,213.68,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0080,EMP_049,Parker King,Full-Time,SITE_004,2026-08-11,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,213.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0090,EMP_049,Parker King,Full-Time,SITE_004,2026-08-12,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0099,EMP_049,Parker King,Full-Time,SITE_004,2026-08-13,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0108,EMP_049,Parker King,Full-Time,SITE_004,2026-08-14,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,213.68,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0025,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0033,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-06,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0042,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-07,Friday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0051,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-08,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0070,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0078,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-11,Tuesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0087,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-12,Wednesday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0096,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-13,Thursday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0106,EMP_050,Taylor Anderson,Full-Time,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,172.24,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0003,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-03,Monday,Night,23:00,07:00,Security Guard,Security License,8.0,159.36,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0011,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-04,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,159.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0046,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-08,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,159.36,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0057,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-09,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,159.36,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0065,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-10,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,159.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0074,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-11,Tuesday,Evening,15:00,23:00,Security Guard,Security License,8.0,159.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0091,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-13,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,159.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0101,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-14,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,159.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0110,EMP_051,Drew Taylor,Full-Time,SITE_001,2026-08-15,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,159.36,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0009,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-03,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,236.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0017,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-04,Tuesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,236.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0026,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-05,Wednesday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,236.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0045,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-07,Friday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,236.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0072,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-10,Monday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,236.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0090,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-12,Wednesday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,236.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0099,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-13,Thursday,Evening,15:00,23:00,Supervisor,Supervisor,8.0,236.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0107,EMP_052,Skyler Moore,Full-Time,SITE_004,2026-08-14,Friday,Morning,07:00,15:00,Supervisor,Supervisor,8.0,236.88,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0003,EMP_053,Morgan King,Part-Time,SITE_001,2026-08-03,Monday,Night,23:00,07:00,Security Guard,Security License,8.0,176.96,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0046,EMP_053,Morgan King,Part-Time,SITE_001,2026-08-08,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,176.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0055,EMP_053,Morgan King,Part-Time,SITE_001,2026-08-09,Sunday,Morning,07:00,15:00,Security Guard,Security License,8.0,176.96,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0110,EMP_053,Morgan King,Part-Time,SITE_001,2026-08-15,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,176.96,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0120,EMP_053,Morgan King,Part-Time,SITE_001,2026-08-16,Sunday,Night,23:00,07:00,Security Guard,Security License,8.0,176.96,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0002,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-03,Monday,Evening,15:00,23:00,Security Guard,Security License,8.0,162.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0010,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-04,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,162.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0019,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-05,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,162.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0030,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-06,Thursday,Night,23:00,07:00,Security Guard,Security License,8.0,162.0,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0066,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-10,Monday,Night,23:00,07:00,Security Guard,Security License,8.0,162.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0075,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-11,Tuesday,Night,23:00,07:00,Security Guard,Security License,8.0,162.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0091,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-13,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,162.0,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0100,EMP_054,Jordan Lee,Full-Time,SITE_001,2026-08-14,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,162.0,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0012,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-04,Tuesday,Night,23:00,07:00,Security Guard,Security License,8.0,177.92,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0028,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-06,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0038,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-07,Friday,Evening,15:00,23:00,Security Guard,Security License,8.0,177.92,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0064,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-10,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0073,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-11,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0082,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-12,Wednesday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0091,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-13,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0109,EMP_055,Skyler Clark,Full-Time,SITE_001,2026-08-15,Saturday,Morning,07:00,15:00,Security Guard,Security License,8.0,177.92,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0010,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-04,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,158.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0020,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-05,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,158.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0028,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-06,Thursday,Morning,07:00,15:00,Security Guard,Security License,8.0,158.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0039,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-07,Friday,Night,23:00,07:00,Security Guard,Security License,8.0,158.0,0.0,2,1
+Employee Friendly,Optimized,SHIFT_0066,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-10,Monday,Night,23:00,07:00,Security Guard,Security License,8.0,158.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0075,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-11,Tuesday,Night,23:00,07:00,Security Guard,Security License,8.0,158.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0084,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-12,Wednesday,Night,23:00,07:00,Security Guard,Security License,8.0,158.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0102,EMP_056,Reese Martin,Full-Time,SITE_001,2026-08-14,Friday,Night,23:00,07:00,Security Guard,Security License,8.0,158.0,0.0,2,2
+Employee Friendly,Optimized,SHIFT_0052,EMP_057,Avery Anderson,Part-Time,SITE_003,2026-08-08,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.72,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0060,EMP_057,Avery Anderson,Part-Time,SITE_003,2026-08-09,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.72,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0069,EMP_057,Avery Anderson,Part-Time,SITE_003,2026-08-10,Monday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,170.72,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0115,EMP_057,Avery Anderson,Part-Time,SITE_003,2026-08-15,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.72,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0124,EMP_057,Avery Anderson,Part-Time,SITE_003,2026-08-16,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,170.72,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0001,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-03,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,170.48,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0020,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-05,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,170.48,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0029,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-06,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,170.48,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0037,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-07,Friday,Morning,07:00,15:00,Security Guard,Security License,8.0,170.48,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0064,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-10,Monday,Morning,07:00,15:00,Security Guard,Security License,8.0,170.48,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0073,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-11,Tuesday,Morning,07:00,15:00,Security Guard,Security License,8.0,170.48,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0083,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-12,Wednesday,Evening,15:00,23:00,Security Guard,Security License,8.0,170.48,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0092,EMP_058,Casey Wilson,Full-Time,SITE_001,2026-08-13,Thursday,Evening,15:00,23:00,Security Guard,Security License,8.0,170.48,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0030,EMP_059,Hayden Martin,Part-Time,SITE_001,2026-08-06,Thursday,Night,23:00,07:00,Security Guard,Security License,8.0,178.0,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0047,EMP_059,Hayden Martin,Part-Time,SITE_001,2026-08-08,Saturday,Evening,15:00,23:00,Security Guard,Security License,8.0,178.0,0.0,5,1
+Employee Friendly,Optimized,SHIFT_0102,EMP_059,Hayden Martin,Part-Time,SITE_001,2026-08-14,Friday,Night,23:00,07:00,Security Guard,Security License,8.0,178.0,0.0,3,2
+Employee Friendly,Optimized,SHIFT_0111,EMP_059,Hayden Martin,Part-Time,SITE_001,2026-08-15,Saturday,Night,23:00,07:00,Security Guard,Security License,8.0,178.0,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0119,EMP_059,Hayden Martin,Part-Time,SITE_001,2026-08-16,Sunday,Evening,15:00,23:00,Security Guard,Security License,8.0,178.0,0.0,5,2
+Employee Friendly,Optimized,SHIFT_0025,EMP_060,Rowan Moore,Part-Time,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,166.88,0.0,3,1
+Employee Friendly,Optimized,SHIFT_0052,EMP_060,Rowan Moore,Part-Time,SITE_003,2026-08-08,Saturday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,166.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0061,EMP_060,Rowan Moore,Part-Time,SITE_003,2026-08-09,Sunday,Evening,15:00,23:00,Warehouse Associate,Inventory,8.0,166.88,0.0,4,1
+Employee Friendly,Optimized,SHIFT_0114,EMP_060,Rowan Moore,Part-Time,SITE_003,2026-08-15,Saturday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,166.88,0.0,4,2
+Employee Friendly,Optimized,SHIFT_0123,EMP_060,Rowan Moore,Part-Time,SITE_003,2026-08-16,Sunday,Morning,07:00,15:00,Warehouse Associate,Inventory,8.0,166.88,0.0,4,2

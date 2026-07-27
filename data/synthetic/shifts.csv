@@ -1,0 +1,127 @@
+shift_id,site_id,date,day_of_week,shift_type,start_time,end_time,duration_hours,required_role,required_skill,min_staff_required,demand_priority
+SHIFT_0001,SITE_001,2026-08-03,Monday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0002,SITE_001,2026-08-03,Monday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0003,SITE_001,2026-08-03,Monday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0004,SITE_002,2026-08-03,Monday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0005,SITE_002,2026-08-03,Monday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0006,SITE_003,2026-08-03,Monday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0007,SITE_003,2026-08-03,Monday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0008,SITE_004,2026-08-03,Monday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0009,SITE_004,2026-08-03,Monday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0010,SITE_001,2026-08-04,Tuesday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0011,SITE_001,2026-08-04,Tuesday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0012,SITE_001,2026-08-04,Tuesday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0013,SITE_002,2026-08-04,Tuesday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0014,SITE_002,2026-08-04,Tuesday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0015,SITE_003,2026-08-04,Tuesday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0016,SITE_003,2026-08-04,Tuesday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0017,SITE_004,2026-08-04,Tuesday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0018,SITE_004,2026-08-04,Tuesday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0019,SITE_001,2026-08-05,Wednesday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0020,SITE_001,2026-08-05,Wednesday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0021,SITE_001,2026-08-05,Wednesday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0022,SITE_002,2026-08-05,Wednesday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0023,SITE_002,2026-08-05,Wednesday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0024,SITE_003,2026-08-05,Wednesday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0025,SITE_003,2026-08-05,Wednesday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0026,SITE_004,2026-08-05,Wednesday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0027,SITE_004,2026-08-05,Wednesday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0028,SITE_001,2026-08-06,Thursday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0029,SITE_001,2026-08-06,Thursday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0030,SITE_001,2026-08-06,Thursday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0031,SITE_002,2026-08-06,Thursday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0032,SITE_002,2026-08-06,Thursday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0033,SITE_003,2026-08-06,Thursday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0034,SITE_003,2026-08-06,Thursday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0035,SITE_004,2026-08-06,Thursday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0036,SITE_004,2026-08-06,Thursday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0037,SITE_001,2026-08-07,Friday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0038,SITE_001,2026-08-07,Friday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0039,SITE_001,2026-08-07,Friday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0040,SITE_002,2026-08-07,Friday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0041,SITE_002,2026-08-07,Friday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0042,SITE_003,2026-08-07,Friday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0043,SITE_003,2026-08-07,Friday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0044,SITE_004,2026-08-07,Friday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0045,SITE_004,2026-08-07,Friday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0046,SITE_001,2026-08-08,Saturday,Morning,7:00,15:00,8,Security Guard,Security License,4,High
+SHIFT_0047,SITE_001,2026-08-08,Saturday,Evening,15:00,23:00,8,Security Guard,Security License,4,High
+SHIFT_0048,SITE_001,2026-08-08,Saturday,Night,23:00,7:00,8,Security Guard,Security License,3,Critical
+SHIFT_0049,SITE_002,2026-08-08,Saturday,Morning,7:00,15:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0050,SITE_002,2026-08-08,Saturday,Evening,15:00,23:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0051,SITE_003,2026-08-08,Saturday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0052,SITE_003,2026-08-08,Saturday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0053,SITE_004,2026-08-08,Saturday,Morning,7:00,15:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0054,SITE_004,2026-08-08,Saturday,Evening,15:00,23:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0055,SITE_001,2026-08-09,Sunday,Morning,7:00,15:00,8,Security Guard,Security License,4,High
+SHIFT_0056,SITE_001,2026-08-09,Sunday,Evening,15:00,23:00,8,Security Guard,Security License,4,High
+SHIFT_0057,SITE_001,2026-08-09,Sunday,Night,23:00,7:00,8,Security Guard,Security License,3,Critical
+SHIFT_0058,SITE_002,2026-08-09,Sunday,Morning,7:00,15:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0059,SITE_002,2026-08-09,Sunday,Evening,15:00,23:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0060,SITE_003,2026-08-09,Sunday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0061,SITE_003,2026-08-09,Sunday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0062,SITE_004,2026-08-09,Sunday,Morning,7:00,15:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0063,SITE_004,2026-08-09,Sunday,Evening,15:00,23:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0064,SITE_001,2026-08-10,Monday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0065,SITE_001,2026-08-10,Monday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0066,SITE_001,2026-08-10,Monday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0067,SITE_002,2026-08-10,Monday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0068,SITE_002,2026-08-10,Monday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0069,SITE_003,2026-08-10,Monday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0070,SITE_003,2026-08-10,Monday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0071,SITE_004,2026-08-10,Monday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0072,SITE_004,2026-08-10,Monday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0073,SITE_001,2026-08-11,Tuesday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0074,SITE_001,2026-08-11,Tuesday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0075,SITE_001,2026-08-11,Tuesday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0076,SITE_002,2026-08-11,Tuesday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0077,SITE_002,2026-08-11,Tuesday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0078,SITE_003,2026-08-11,Tuesday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0079,SITE_003,2026-08-11,Tuesday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0080,SITE_004,2026-08-11,Tuesday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0081,SITE_004,2026-08-11,Tuesday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0082,SITE_001,2026-08-12,Wednesday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0083,SITE_001,2026-08-12,Wednesday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0084,SITE_001,2026-08-12,Wednesday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0085,SITE_002,2026-08-12,Wednesday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0086,SITE_002,2026-08-12,Wednesday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0087,SITE_003,2026-08-12,Wednesday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0088,SITE_003,2026-08-12,Wednesday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0089,SITE_004,2026-08-12,Wednesday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0090,SITE_004,2026-08-12,Wednesday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0091,SITE_001,2026-08-13,Thursday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0092,SITE_001,2026-08-13,Thursday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0093,SITE_001,2026-08-13,Thursday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0094,SITE_002,2026-08-13,Thursday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0095,SITE_002,2026-08-13,Thursday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0096,SITE_003,2026-08-13,Thursday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0097,SITE_003,2026-08-13,Thursday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0098,SITE_004,2026-08-13,Thursday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0099,SITE_004,2026-08-13,Thursday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0100,SITE_001,2026-08-14,Friday,Morning,7:00,15:00,8,Security Guard,Security License,3,High
+SHIFT_0101,SITE_001,2026-08-14,Friday,Evening,15:00,23:00,8,Security Guard,Security License,3,High
+SHIFT_0102,SITE_001,2026-08-14,Friday,Night,23:00,7:00,8,Security Guard,Security License,2,Critical
+SHIFT_0103,SITE_002,2026-08-14,Friday,Morning,7:00,15:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0104,SITE_002,2026-08-14,Friday,Evening,15:00,23:00,8,Retail Associate,Customer Service,4,Normal
+SHIFT_0105,SITE_003,2026-08-14,Friday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0106,SITE_003,2026-08-14,Friday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,5,High
+SHIFT_0107,SITE_004,2026-08-14,Friday,Morning,7:00,15:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0108,SITE_004,2026-08-14,Friday,Evening,15:00,23:00,8,Supervisor,Supervisor,3,Normal
+SHIFT_0109,SITE_001,2026-08-15,Saturday,Morning,7:00,15:00,8,Security Guard,Security License,4,High
+SHIFT_0110,SITE_001,2026-08-15,Saturday,Evening,15:00,23:00,8,Security Guard,Security License,4,High
+SHIFT_0111,SITE_001,2026-08-15,Saturday,Night,23:00,7:00,8,Security Guard,Security License,3,Critical
+SHIFT_0112,SITE_002,2026-08-15,Saturday,Morning,7:00,15:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0113,SITE_002,2026-08-15,Saturday,Evening,15:00,23:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0114,SITE_003,2026-08-15,Saturday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0115,SITE_003,2026-08-15,Saturday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0116,SITE_004,2026-08-15,Saturday,Morning,7:00,15:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0117,SITE_004,2026-08-15,Saturday,Evening,15:00,23:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0118,SITE_001,2026-08-16,Sunday,Morning,7:00,15:00,8,Security Guard,Security License,4,High
+SHIFT_0119,SITE_001,2026-08-16,Sunday,Evening,15:00,23:00,8,Security Guard,Security License,4,High
+SHIFT_0120,SITE_001,2026-08-16,Sunday,Night,23:00,7:00,8,Security Guard,Security License,3,Critical
+SHIFT_0121,SITE_002,2026-08-16,Sunday,Morning,7:00,15:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0122,SITE_002,2026-08-16,Sunday,Evening,15:00,23:00,8,Retail Associate,Customer Service,6,High
+SHIFT_0123,SITE_003,2026-08-16,Sunday,Morning,7:00,15:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0124,SITE_003,2026-08-16,Sunday,Evening,15:00,23:00,8,Warehouse Associate,Inventory,3,Normal
+SHIFT_0125,SITE_004,2026-08-16,Sunday,Morning,7:00,15:00,8,Supervisor,Supervisor,2,Normal
+SHIFT_0126,SITE_004,2026-08-16,Sunday,Evening,15:00,23:00,8,Supervisor,Supervisor,2,Normal

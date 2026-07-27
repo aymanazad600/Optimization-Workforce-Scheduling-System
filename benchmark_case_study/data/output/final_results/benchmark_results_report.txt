@@ -1,0 +1,28 @@
+BENCHMARK OPTIMIZATION RESULTS
+============================================================
+Instance: 5_7_10_2
+
+FINAL RESULT
+------------------------------------------------------------
+Solver status:                 OPTIMAL
+Optimal objective:             0
+Independent verification:      PASS
+RosterViewer penalty:          0
+
+SCHEDULE SUMMARY
+------------------------------------------------------------
+Employees:                     10
+Tasks:                         2
+Shifts:                        35
+Required hours:                302.0
+Assigned hours:                302.0
+Coverage shortage intervals:   0
+Coverage excess intervals:     0
+
+CONCLUSION
+------------------------------------------------------------
+OR-Tools CP-SAT found a zero-penalty schedule and proved global
+optimality because both the objective value and the best bound reached
+zero. The schedule assigns exactly the required 302 staff-hours, meets
+all employee and scheduling constraints, passes the independent Python
+verification, and is accepted by the official RosterViewer with penalty 0.

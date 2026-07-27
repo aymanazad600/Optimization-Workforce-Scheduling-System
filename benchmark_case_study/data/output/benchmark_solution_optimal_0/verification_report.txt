@@ -1,0 +1,41 @@
+INDEPENDENT BENCHMARK SOLUTION VERIFICATION
+=======================================================
+Overall result: PASS
+
+RECALCULATED METRICS
+-------------------------------------------------------
+Employees: 10
+Shifts: 35
+Activity Assignments: 1208
+Assigned Hours: 302.0
+Coverage Rows: 1344
+Coverage Shortage Intervals: 0
+Coverage Excess Intervals: 0
+Total Excess 15 Minute Assignments: 0
+Minimum Observed Rest Minutes: 840
+Maximum Consecutive Shift Start Days: 4
+Shortest Activity Block Minutes: 60
+Duplicate Activity Assignments: 0
+Recalculated Objective: 0
+Claimed Objective: 0
+
+CHECKS PERFORMED
+-------------------------------------------------------
+Planning-horizon and 15-minute alignment
+Permitted shift starts
+Shift duration limits
+At most one shift start per employee per calendar day
+Minimum 14-hour rest
+Maximum five consecutive shift-start days
+Employee minimum and maximum workload
+Exactly one activity in every worked interval
+No activity outside a shift
+Minimum one-hour continuous activity blocks
+Minimum coverage for every interval and task
+Quadratic overstaffing objective
+Agreement with all exported CSV totals
+Agreement with solver_summary.txt objective
+
+ERRORS
+-------------------------------------------------------
+None.

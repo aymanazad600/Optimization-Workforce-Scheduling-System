@@ -1,0 +1,2 @@
+schedule_type,baseline_method,total_labor_cost,total_overtime_hours,coverage_rate,understaffed_shifts,unfilled_staff_positions,total_required_staff,total_assigned_staff,average_preference_score,fairness_score,solver_runtime_seconds,full_time_employees_meeting_64,part_time_employees_meeting_40
+Baseline,Operational greedy heuristic,79411.8,4.0,100.0,0,0,452,452,3.31,97.08,1.6437,41,16

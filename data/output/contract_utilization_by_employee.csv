@@ -1,0 +1,121 @@
+employee_id,employee_name,primary_role,contract_type,max_weekly_hours,max_overtime_hours,schedule_type,total_hours,shift_count,overtime_hours,average_preference_score,total_labor_cost,minimum_target_hours,preferred_target_hours,hours_above_or_below_minimum,meets_minimum_target,meets_full_time_ideal,exceeds_full_time_ideal,utilization_status
+EMP_006,Jamie Hall,Retail Associate,Full-Time,42,8,Baseline,72.0,9,0.0,3.0,1504.8,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_009,Robin Clark,Retail Associate,Full-Time,44,6,Baseline,72.0,9,0.0,3.0,1595.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_010,Sam Brown,Retail Associate,Full-Time,42,4,Baseline,64.0,8,0.0,3.0,1186.56,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_013,Alex Brown,Retail Associate,Full-Time,42,4,Baseline,64.0,8,0.0,3.0,1124.48,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_015,Jamie Scott,Retail Associate,Full-Time,44,8,Baseline,72.0,9,0.0,3.0,1253.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_021,Sam King,Retail Associate,Full-Time,40,4,Baseline,72.0,9,0.0,4.0,1319.04,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_024,Cameron Scott,Retail Associate,Full-Time,42,6,Baseline,64.0,8,0.0,3.0,1336.32,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_029,Avery Anderson,Retail Associate,Full-Time,40,8,Baseline,72.0,9,0.0,3.0,1396.8,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_031,Taylor Scott,Retail Associate,Full-Time,42,6,Baseline,64.0,8,0.0,3.0,1101.44,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_034,Cameron Scott,Retail Associate,Full-Time,40,8,Baseline,72.0,9,0.0,3.0,1517.04,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_037,Quinn Scott,Retail Associate,Full-Time,42,4,Baseline,72.0,9,0.0,3.0,1577.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_004,Skyler Moore,Security Guard,Full-Time,44,8,Baseline,72.0,9,0.0,3.11,1711.44,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_005,Avery Wright,Security Guard,Full-Time,42,6,Baseline,72.0,9,0.0,2.67,1523.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_011,Blake King,Security Guard,Full-Time,44,4,Baseline,64.0,8,0.0,3.0,1434.88,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_017,Rowan Lee,Security Guard,Full-Time,44,4,Baseline,64.0,8,0.0,4.0,1287.68,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_022,Taylor Martin,Security Guard,Full-Time,40,4,Baseline,64.0,8,0.0,3.75,1468.8,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_051,Drew Taylor,Security Guard,Full-Time,40,4,Baseline,72.0,9,0.0,3.67,1434.24,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_054,Jordan Lee,Security Guard,Full-Time,40,6,Baseline,64.0,8,0.0,2.88,1296.0,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_055,Skyler Clark,Security Guard,Full-Time,44,6,Baseline,72.0,9,0.0,2.78,1601.28,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_056,Reese Martin,Security Guard,Full-Time,40,8,Baseline,64.0,8,0.0,3.0,1264.0,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_058,Casey Wilson,Security Guard,Full-Time,42,8,Baseline,64.0,8,0.0,2.75,1363.84,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_003,Cameron Young,Supervisor,Full-Time,44,4,Baseline,64.0,8,0.0,3.0,1783.68,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_008,Jordan Wright,Supervisor,Full-Time,40,8,Baseline,72.0,9,0.0,4.0,1748.16,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_023,Avery Wilson,Supervisor,Full-Time,42,6,Baseline,72.0,9,0.0,4.0,1853.28,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_030,Alex Martin,Supervisor,Full-Time,44,4,Baseline,72.0,9,0.0,3.0,1698.48,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_040,Robin Wright,Supervisor,Full-Time,42,4,Baseline,72.0,9,0.0,3.0,1771.2,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_043,Morgan Scott,Supervisor,Full-Time,40,8,Baseline,72.0,9,0.0,4.0,2210.4,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_049,Parker King,Supervisor,Full-Time,44,8,Baseline,72.0,9,0.0,3.0,1923.12,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_052,Skyler Moore,Supervisor,Full-Time,44,4,Baseline,72.0,9,0.0,3.0,2131.92,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_001,Emerson Scott,Warehouse Associate,Full-Time,44,4,Baseline,72.0,9,0.0,4.0,1722.24,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_012,Casey Thomas,Warehouse Associate,Full-Time,44,8,Baseline,72.0,9,0.0,3.0,1689.84,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_014,Taylor King,Warehouse Associate,Full-Time,40,4,Baseline,72.0,9,0.0,3.0,1631.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_016,Skyler Scott,Warehouse Associate,Full-Time,42,4,Baseline,72.0,9,0.0,3.0,1375.92,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_019,Avery King,Warehouse Associate,Full-Time,42,4,Baseline,80.0,10,0.0,4.0,1448.8,64,80.0,16.0,True,True,False,Reached Full-Time preferred target
+EMP_025,Casey Taylor,Warehouse Associate,Full-Time,40,4,Baseline,72.0,9,0.0,4.0,1530.72,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_028,Emerson Brown,Warehouse Associate,Full-Time,44,8,Baseline,72.0,9,0.0,4.0,1660.32,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_033,Cameron Anderson,Warehouse Associate,Full-Time,40,8,Baseline,72.0,9,0.0,3.0,1520.64,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_035,Riley Young,Warehouse Associate,Full-Time,44,8,Baseline,72.0,9,0.0,3.0,1576.08,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_042,Quinn Hall,Warehouse Associate,Full-Time,42,8,Baseline,72.0,9,0.0,3.0,1719.36,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_046,Quinn Moore,Warehouse Associate,Full-Time,44,6,Baseline,80.0,10,0.0,4.0,1791.2,64,80.0,16.0,True,True,False,Reached Full-Time preferred target
+EMP_050,Taylor Anderson,Warehouse Associate,Full-Time,44,8,Baseline,72.0,9,0.0,3.0,1550.16,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_002,Taylor Wright,Retail Associate,Part-Time,24,2,Baseline,40.0,5,0.0,4.2,751.2,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_018,Jordan Wright,Retail Associate,Part-Time,24,4,Baseline,40.0,5,0.0,3.2,770.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_026,Jordan Smith,Retail Associate,Part-Time,28,4,Baseline,40.0,5,4.0,4.2,914.36,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_032,Hayden Anderson,Retail Associate,Part-Time,24,0,Baseline,32.0,4,0.0,4.25,566.08,40,,-8.0,False,False,False,Below Part-Time operational minimum
+EMP_039,Riley Young,Retail Associate,Part-Time,28,4,Baseline,32.0,4,0.0,3.0,652.48,40,,-8.0,False,False,False,Below Part-Time operational minimum
+EMP_045,Cameron Smith,Retail Associate,Part-Time,28,0,Baseline,40.0,5,0.0,4.2,812.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_048,Robin Hall,Retail Associate,Part-Time,24,4,Baseline,40.0,5,0.0,4.2,801.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_020,Parker Moore,Security Guard,Part-Time,30,0,Baseline,40.0,5,0.0,2.4,894.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_027,Taylor Clark,Security Guard,Part-Time,30,0,Baseline,40.0,5,0.0,3.4,906.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_036,Hayden Smith,Security Guard,Part-Time,30,4,Baseline,40.0,5,0.0,2.6,766.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_041,Avery Smith,Security Guard,Part-Time,24,2,Baseline,40.0,5,0.0,2.8,858.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_044,Quinn Young,Security Guard,Part-Time,28,4,Baseline,40.0,5,0.0,3.0,974.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_047,Blake Anderson,Security Guard,Part-Time,28,2,Baseline,40.0,5,0.0,2.8,846.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_053,Morgan King,Security Guard,Part-Time,24,0,Baseline,40.0,5,0.0,2.8,884.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_059,Hayden Martin,Security Guard,Part-Time,24,0,Baseline,40.0,5,0.0,4.0,890.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_007,Rowan Moore,Supervisor,Part-Time,28,2,Baseline,40.0,5,0.0,3.6,990.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_038,Emerson Young,Warehouse Associate,Part-Time,24,0,Baseline,32.0,4,0.0,3.75,808.32,40,,-8.0,False,False,False,Below Part-Time operational minimum
+EMP_057,Avery Anderson,Warehouse Associate,Part-Time,24,4,Baseline,40.0,5,0.0,3.8,853.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_060,Rowan Moore,Warehouse Associate,Part-Time,24,2,Baseline,40.0,5,0.0,3.6,834.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_006,Jamie Hall,Retail Associate,Full-Time,42,8,Optimized,64.0,8,0.0,3.0,1337.6,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_009,Robin Clark,Retail Associate,Full-Time,44,6,Optimized,64.0,8,0.0,3.0,1418.24,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_010,Sam Brown,Retail Associate,Full-Time,42,4,Optimized,72.0,9,0.0,3.0,1334.88,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_013,Alex Brown,Retail Associate,Full-Time,42,4,Optimized,72.0,9,0.0,3.0,1265.04,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_015,Jamie Scott,Retail Associate,Full-Time,44,8,Optimized,72.0,9,0.0,3.0,1253.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_021,Sam King,Retail Associate,Full-Time,40,4,Optimized,72.0,9,0.0,4.0,1319.04,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_024,Cameron Scott,Retail Associate,Full-Time,42,6,Optimized,64.0,8,0.0,3.0,1336.32,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_029,Avery Anderson,Retail Associate,Full-Time,40,8,Optimized,64.0,8,0.0,3.0,1241.6,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_031,Taylor Scott,Retail Associate,Full-Time,42,6,Optimized,72.0,9,0.0,3.0,1239.12,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_034,Cameron Scott,Retail Associate,Full-Time,40,8,Optimized,64.0,8,0.0,3.0,1348.48,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_037,Quinn Scott,Retail Associate,Full-Time,42,4,Optimized,64.0,8,0.0,3.0,1402.24,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_004,Skyler Moore,Security Guard,Full-Time,44,8,Optimized,64.0,8,0.0,4.0,1521.28,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_005,Avery Wright,Security Guard,Full-Time,42,6,Optimized,64.0,8,0.0,2.88,1354.24,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_011,Blake King,Security Guard,Full-Time,44,4,Optimized,64.0,8,0.0,2.62,1434.88,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_017,Rowan Lee,Security Guard,Full-Time,44,4,Optimized,72.0,9,0.0,4.0,1448.64,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_022,Taylor Martin,Security Guard,Full-Time,40,4,Optimized,64.0,8,0.0,4.0,1468.8,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_051,Drew Taylor,Security Guard,Full-Time,40,4,Optimized,72.0,9,0.0,3.56,1434.24,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_054,Jordan Lee,Security Guard,Full-Time,40,6,Optimized,72.0,9,0.0,3.0,1458.0,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_055,Skyler Clark,Security Guard,Full-Time,44,6,Optimized,64.0,8,0.0,2.38,1423.36,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_056,Reese Martin,Security Guard,Full-Time,40,8,Optimized,72.0,9,0.0,2.33,1422.0,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_058,Casey Wilson,Security Guard,Full-Time,42,8,Optimized,64.0,8,0.0,3.0,1363.84,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_003,Cameron Young,Supervisor,Full-Time,44,4,Optimized,72.0,9,0.0,3.0,2006.64,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_008,Jordan Wright,Supervisor,Full-Time,40,8,Optimized,72.0,9,0.0,4.0,1748.16,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_023,Avery Wilson,Supervisor,Full-Time,42,6,Optimized,72.0,9,0.0,4.0,1853.28,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_030,Alex Martin,Supervisor,Full-Time,44,4,Optimized,72.0,9,0.0,3.0,1698.48,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_040,Robin Wright,Supervisor,Full-Time,42,4,Optimized,72.0,9,0.0,3.0,1771.2,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_043,Morgan Scott,Supervisor,Full-Time,40,8,Optimized,72.0,9,0.0,4.0,2210.4,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_049,Parker King,Supervisor,Full-Time,44,8,Optimized,72.0,9,0.0,3.0,1923.12,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_052,Skyler Moore,Supervisor,Full-Time,44,4,Optimized,64.0,8,0.0,3.0,1895.04,64,80.0,0.0,True,False,False,Met Full-Time minimum
+EMP_001,Emerson Scott,Warehouse Associate,Full-Time,44,4,Optimized,72.0,9,0.0,4.0,1722.24,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_012,Casey Thomas,Warehouse Associate,Full-Time,44,8,Optimized,72.0,9,0.0,3.0,1689.84,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_014,Taylor King,Warehouse Associate,Full-Time,40,4,Optimized,72.0,9,0.0,3.0,1631.52,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_016,Skyler Scott,Warehouse Associate,Full-Time,42,4,Optimized,72.0,9,0.0,3.0,1375.92,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_019,Avery King,Warehouse Associate,Full-Time,42,4,Optimized,80.0,10,0.0,4.0,1448.8,64,80.0,16.0,True,True,False,Reached Full-Time preferred target
+EMP_025,Casey Taylor,Warehouse Associate,Full-Time,40,4,Optimized,72.0,9,0.0,4.0,1530.72,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_028,Emerson Brown,Warehouse Associate,Full-Time,44,8,Optimized,72.0,9,0.0,4.0,1660.32,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_033,Cameron Anderson,Warehouse Associate,Full-Time,40,8,Optimized,72.0,9,0.0,3.0,1520.64,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_035,Riley Young,Warehouse Associate,Full-Time,44,8,Optimized,72.0,9,0.0,3.0,1576.08,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_042,Quinn Hall,Warehouse Associate,Full-Time,42,8,Optimized,72.0,9,0.0,3.0,1719.36,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_046,Quinn Moore,Warehouse Associate,Full-Time,44,6,Optimized,72.0,9,0.0,4.0,1612.08,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_050,Taylor Anderson,Warehouse Associate,Full-Time,44,8,Optimized,72.0,9,0.0,3.0,1550.16,64,80.0,8.0,True,False,False,Met Full-Time minimum
+EMP_002,Taylor Wright,Retail Associate,Part-Time,24,2,Optimized,40.0,5,0.0,4.8,751.2,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_018,Jordan Wright,Retail Associate,Part-Time,24,4,Optimized,40.0,5,0.0,3.8,770.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_026,Jordan Smith,Retail Associate,Part-Time,28,4,Optimized,40.0,5,0.0,4.4,870.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_032,Hayden Anderson,Retail Associate,Part-Time,24,0,Optimized,40.0,5,0.0,4.8,707.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_039,Riley Young,Retail Associate,Part-Time,28,4,Optimized,40.0,5,0.0,3.6,815.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_045,Cameron Smith,Retail Associate,Part-Time,28,0,Optimized,40.0,5,0.0,4.6,812.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_048,Robin Hall,Retail Associate,Part-Time,24,4,Optimized,40.0,5,0.0,4.6,801.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_020,Parker Moore,Security Guard,Part-Time,30,0,Optimized,40.0,5,0.0,3.0,894.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_027,Taylor Clark,Security Guard,Part-Time,30,0,Optimized,40.0,5,0.0,4.8,906.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_036,Hayden Smith,Security Guard,Part-Time,30,4,Optimized,40.0,5,0.0,3.2,766.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_041,Avery Smith,Security Guard,Part-Time,24,2,Optimized,40.0,5,0.0,3.4,858.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_044,Quinn Young,Security Guard,Part-Time,28,4,Optimized,40.0,5,0.0,3.6,974.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_047,Blake Anderson,Security Guard,Part-Time,28,2,Optimized,40.0,5,0.0,3.2,846.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_053,Morgan King,Security Guard,Part-Time,24,0,Optimized,40.0,5,0.0,3.6,884.8,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_059,Hayden Martin,Security Guard,Part-Time,24,0,Optimized,40.0,5,0.0,4.4,890.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_007,Rowan Moore,Supervisor,Part-Time,28,2,Optimized,40.0,5,0.0,3.6,990.0,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_038,Emerson Young,Warehouse Associate,Part-Time,24,0,Optimized,40.0,5,0.0,3.6,1010.4,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_057,Avery Anderson,Warehouse Associate,Part-Time,24,4,Optimized,40.0,5,0.0,3.8,853.6,40,,0.0,True,False,False,Met Part-Time operational minimum
+EMP_060,Rowan Moore,Warehouse Associate,Part-Time,24,2,Optimized,40.0,5,0.0,3.8,834.4,40,,0.0,True,False,False,Met Part-Time operational minimum
