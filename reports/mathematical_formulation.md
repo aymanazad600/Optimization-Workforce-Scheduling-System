@@ -130,17 +130,17 @@ Let:
 
 Eligibility is defined by:
 
-$$
+```math
 \text{eligible}_{e,s}
 =
 a_{e,s} \cdot r_{e,s} \cdot k_{e,s}
-$$
+```
 
 An assignment variable is created only when:
 
-$$
+```math
 \text{eligible}_{e,s}=1
-$$
+```
 
 ---
 
@@ -148,19 +148,19 @@ $$
 
 ### Full-Time
 
-$$
+```math
 L_e = 64
-$$
+```
 
-$$
+```math
 U_e = 80
-$$
+```
 
 Therefore, each Full-Time employee must receive:
 
-$$
+```math
 64 \le H_e \le 80
-$$
+```
 
 over the two-week planning horizon.
 
@@ -168,37 +168,37 @@ over the two-week planning horizon.
 
 The stated business minimum is:
 
-$$
+```math
 38 \text{ hours}
-$$
+```
 
 All current shifts are 8 hours long.
 
 Therefore:
 
-$$
+```math
 4 \times 8 = 32 < 38
-$$
+```
 
 and:
 
-$$
+```math
 5 \times 8 = 40 \ge 38
-$$
+```
 
 The operational minimum becomes:
 
-$$
+```math
 L_e = 40
-$$
+```
 
 for Part-Time employees.
 
 The final model requires:
 
-$$
+```math
 H_e \ge 40
-$$
+```
 
 for every Part-Time employee.
 
@@ -208,54 +208,54 @@ for every Part-Time employee.
 
 ### Assignment variable
 
-$$
+```math
 x_{e,s}
 =
 \begin{cases}
 1, & \text{if employee } e \text{ is assigned to shift } s \\
 0, & \text{otherwise}
 \end{cases}
-$$
+```
 
 ### Employee total-hours variable
 
-$$
+```math
 H_e = \sum_{s \in S} h_s x_{e,s}
-$$
+```
 
 ### Weekly-hours expression
 
-$$
+```math
 H_{e,w}
 =
 \sum_{s \in S_w} h_s x_{e,s}
-$$
+```
 
 ### Weekly overtime variable
 
-$$
+```math
 OT_{e,w} \ge 0
-$$
+```
 
 ### Total overtime variable
 
-$$
+```math
 OT^{Total}
 =
 \sum_{e \in E}
 \sum_{w \in W}
 OT_{e,w}
-$$
+```
 
 ### Group total-hours variable
 
 For role-contract group $g$:
 
-$$
+```math
 T_g
 =
 \sum_{e \in E_g} H_e
-$$
+```
 
 ---
 
@@ -265,13 +265,13 @@ $$
 
 Every shift must receive exactly its required number of employees:
 
-$$
+```math
 \sum_{e \in E} x_{e,s}
 =
 q_s
 \qquad
 \forall s \in S
-$$
+```
 
 Exact coverage prevents:
 
@@ -284,19 +284,19 @@ Exact coverage prevents:
 
 An unavailable employee cannot be assigned:
 
-$$
+```math
 x_{e,s}
 \le
 a_{e,s}
 \qquad
 \forall e \in E,\ s \in S
-$$
+```
 
 In implementation, no decision variable is created when:
 
-$$
+```math
 a_{e,s}=0
-$$
+```
 
 ---
 
@@ -304,13 +304,13 @@ $$
 
 An employee must have the role required by the shift:
 
-$$
+```math
 x_{e,s}
 \le
 r_{e,s}
 \qquad
 \forall e \in E,\ s \in S
-$$
+```
 
 ---
 
@@ -318,13 +318,13 @@ $$
 
 An employee must possess the shift's required skill:
 
-$$
+```math
 x_{e,s}
 \le
 k_{e,s}
 \qquad
 \forall e \in E,\ s \in S
-$$
+```
 
 ---
 
@@ -332,13 +332,13 @@ $$
 
 An employee cannot work more than one shift on the same calendar day:
 
-$$
+```math
 \sum_{s \in S_d} x_{e,s}
 \le
 1
 \qquad
 \forall e \in E,\ d \in D
-$$
+```
 
 ---
 
@@ -346,13 +346,13 @@ $$
 
 For each employee and week:
 
-$$
+```math
 H_{e,w}
 \le
 H^{reg}_{e,w}
 +
 H^{OT}_{e,w}
-$$
+```
 
 This prevents assignments beyond the employee's permitted weekly total.
 
@@ -362,19 +362,19 @@ This prevents assignments beyond the employee's permitted weekly total.
 
 Overtime is defined using:
 
-$$
+```math
 OT_{e,w}
 \ge
 H_{e,w}
 -
 H^{reg}_{e,w}
-$$
+```
 
 with:
 
-$$
+```math
 OT_{e,w} \ge 0
-$$
+```
 
 The solver minimizes overtime in Stage 3.
 
@@ -384,19 +384,19 @@ The solver minimizes overtime in Stage 3.
 
 If a Night shift on one day and a Morning shift on the following day are incompatible, then:
 
-$$
+```math
 x_{e,s_1}
 +
 x_{e,s_2}
 \le
 1
-$$
+```
 
 for every employee $e$ and incompatible pair:
 
-$$
+```math
 (s_1,s_2) \in I
-$$
+```
 
 This prevents a Night shift followed immediately by the next day's Morning shift.
 
@@ -406,9 +406,9 @@ This prevents a Night shift followed immediately by the next day's Morning shift
 
 For every Full-Time employee:
 
-$$
+```math
 H_e \ge 64
-$$
+```
 
 ---
 
@@ -416,9 +416,9 @@ $$
 
 For every Full-Time employee:
 
-$$
+```math
 H_e \le 80
-$$
+```
 
 In the final project, 80 hours acts as the maximum protected target for the two-week schedule.
 
@@ -428,9 +428,9 @@ In the final project, 80 hours acts as the maximum protected target for the two-
 
 For every Part-Time employee:
 
-$$
+```math
 H_e \ge 40
-$$
+```
 
 This operationally satisfies the stated 38-hour target using five 8-hour shifts.
 
@@ -452,9 +452,9 @@ The first stage searches for any schedule satisfying all hard constraints.
 
 Conceptually:
 
-$$
+```math
 \text{Find } x
-$$
+```
 
 subject to:
 
@@ -481,44 +481,44 @@ This proves that the corrected demand design supports the final contract policy.
 
 After all contract minimums are guaranteed, the model maximizes total Full-Time hours:
 
-$$
+```math
 \max
 \sum_{e \in E^{FT}} H_e
-$$
+```
 
 subject to all Stage 1 constraints.
 
 The optimal result was:
 
-$$
+```math
 \sum_{e \in E^{FT}} H_e
 =
 2,856
-$$
+```
 
 This value is then fixed:
 
-$$
+```math
 \sum_{e \in E^{FT}} H_e
 =
 2,856
-$$
+```
 
 Role-contract group totals are also fixed so lower-priority objectives cannot transfer hours away from Full-Time employees later.
 
 Part-Time employees collectively receive:
 
-$$
+```math
 19 \times 40 = 760
-$$
+```
 
 hours.
 
 Therefore:
 
-$$
+```math
 2,856 + 760 = 3,616
-$$
+```
 
 which equals total demand.
 
@@ -528,25 +528,25 @@ which equals total demand.
 
 With Full-Time-first allocation fixed, the model minimizes:
 
-$$
+```math
 \min OT^{Total}
-$$
+```
 
 where:
 
-$$
+```math
 OT^{Total}
 =
 \sum_{e \in E}
 \sum_{w \in W}
 OT_{e,w}
-$$
+```
 
 The final result was:
 
-$$
+```math
 OT^{Total}=0
-$$
+```
 
 This value is fixed before Stage 4.
 
@@ -556,7 +556,7 @@ This value is fixed before Stage 4.
 
 After coverage, contract allocation, and overtime are fixed, the model minimizes a lower-priority business objective:
 
-$$
+```math
 \min
 \left[
 \text{LabourCost}
@@ -567,11 +567,11 @@ $$
 +
 \lambda_F \text{GroupFairnessDeviation}
 \right]
-$$
+```
 
 ### Labour cost
 
-$$
+```math
 \text{LabourCost}
 =
 \sum_{e \in E}
@@ -579,25 +579,25 @@ $$
 c_e h_s x_{e,s}
 +
 \text{overtime premium}
-$$
+```
 
 ### Preference penalty
 
 Preference scores range from 1 to 5.
 
-$$
+```math
 \text{PreferencePenalty}_{e,s}
 =
 5-p_{e,s}
-$$
+```
 
 Total preference penalty:
 
-$$
+```math
 \sum_{e \in E}
 \sum_{s \in S}
 (5-p_{e,s})x_{e,s}
-$$
+```
 
 ### Skill-gap penalty
 
@@ -605,25 +605,25 @@ Employees with more listed useful skills receive a smaller penalty.
 
 Let:
 
-$$
+```math
 m^{max} = \max_{e \in E} m_e
-$$
+```
 
 Then:
 
-$$
+```math
 \text{SkillGap}_e
 =
 m^{max}-m_e
-$$
+```
 
 Total skill-gap penalty:
 
-$$
+```math
 \sum_{e \in E}
 \sum_{s \in S}
 (m^{max}-m_e)x_{e,s}
-$$
+```
 
 ### Within-group fairness deviation
 
@@ -631,21 +631,21 @@ Fairness is measured inside each role-contract group.
 
 For group $g$ with $n_g$ employees and fixed total $T_g$, the scaled deviation for employee $e \in E_g$ is:
 
-$$
+```math
 D_{e,g}
 \ge
 \left|
 n_g H_e - T_g
 \right|
-$$
+```
 
 The total fairness penalty is:
 
-$$
+```math
 \sum_{g \in G}
 \sum_{e \in E_g}
 D_{e,g}
-$$
+```
 
 This avoids comparing Full-Time and Part-Time employees as if they should have equal workloads.
 
@@ -685,21 +685,21 @@ The scenario analysis changes only Stage-4 weights.
 
 All scenarios preserve:
 
-$$
+```math
 \text{Coverage}=100\%
-$$
+```
 
-$$
+```math
 OT^{Total}=0
-$$
+```
 
-$$
+```math
 \text{FT minimum success}=100\%
-$$
+```
 
-$$
+```math
 \text{PT minimum success}=100\%
-$$
+```
 
 ---
 
@@ -756,9 +756,9 @@ The baseline cannot revise previous assignments globally.
 
 ### Full-Time
 
-$$
+```math
 64 \le H_e \le 80
-$$
+```
 
 Observed:
 
@@ -771,9 +771,9 @@ Observed:
 
 ### Part-Time
 
-$$
+```math
 H_e = 40
-$$
+```
 
 for every Part-Time employee.
 
@@ -798,7 +798,7 @@ The lexicographic structure prevents this.
 
 The final priority relationship is:
 
-$$
+```math
 \text{Feasibility}
 \succ
 \text{Full-Time-first allocation}
@@ -806,13 +806,13 @@ $$
 \text{Overtime minimization}
 \succ
 \text{Cost, preference, skill, fairness}
-$$
+```
 
 The symbol:
 
-$$
+```math
 \succ
-$$
+```
 
 means “has higher priority than.”
 
