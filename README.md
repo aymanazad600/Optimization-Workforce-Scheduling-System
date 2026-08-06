@@ -273,3 +273,8 @@ Full benchmark files, code, verification reports, screenshots, and results are a
 ## Project Status
 
 The optimization model, validation, baseline comparison, scenario analysis, Excel outputs, Power BI dashboard, and GitHub presentation materials are complete.
+
+## Resources Used
+
+Web search, AI tools, and online documentation were used for research, learning, troubleshooting, and technical reference.
+
