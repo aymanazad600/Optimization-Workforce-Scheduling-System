@@ -1,280 +1,43 @@
-# Optimization-Based Multi-Site Workforce Scheduling System
+# How the two-week roster was built
 
-An end-to-end workforce scheduling project that transforms employee, site, availability, skill, contract, preference, and staffing-demand data into a validated two-week schedule using mathematical optimization.
+A shift needed a qualified employee at a specific site and time. Filling those positions was only half the problem. Each employee also needed enough work across the full fortnight.
 
-The system produces operational outputs for managers, site supervisors, and employees.
+[Results](../README.md#results) · [Model specification](../reports/mathematical_formulation.md) · [Source code](../src/optimization_model.py)
 
-![Project Workflow](screenshots/01_project_workflow.png)
+## Check the inputs
 
----
+I started with [synthetic employees](../data/synthetic/employees.csv), their [availability](../data/synthetic/availability.csv) and [preferences](../data/synthetic/preferences.csv). A worker could be available for a shift and still lack the required role or skill.
 
-## 1. Business Problem
+![Employee records with role and contract information.](screenshots/02_raw_employee_data.png)
 
-A multi-site service company must assign employees across security, retail, warehouse, and facility-service locations.
+Next I compared demand by role against available labour. The first version left too few eligible shifts for some staff to reach their minimums. I revised the synthetic demand, then used the same [shift requirements](../data/synthetic/shifts.csv) for both scheduling methods.
 
-The schedule must:
+![The shift demand table specifies staffing requirements across sites and dates.](screenshots/03_shift_demand.png)
 
-- cover every required staffing position,
-- assign only available and qualified employees,
-- match required roles, skills, and certifications,
-- prevent multiple assignments for the same employee on the same day,
-- respect weekly and overtime limits,
-- provide Full-Time employees at least 64 hours over two weeks,
-- provide Part-Time employees at least 38 hours, operationalized as 40 hours because all shifts are 8 hours,
-- improve employee preferences and workload fairness.
+[Capacity audit](../data/output/demand_capacity_role_audit.csv) · [Input design](../reports/dataset_design.md)
 
----
+## Assign people to shifts
 
-## 2. Project Scale
+The [baseline](../src/baseline_scheduler.py) makes one assignment at a time. In the [CP-SAT model](../src/optimization_model.py), a binary decision represents whether a particular employee takes a shift. The solver enforces coverage, eligibility, working-hour limits and at most one shift per day.
 
-| Measure | Result |
-|---|---:|
-| Employees | 60 |
-| Sites | 4 |
-| Planning horizon | 14 days |
-| Shift-demand rows | 126 |
-| Required assignments | 452 |
-| Required hours | 3,616 |
-| Eligible assignment variables | 1,420 |
+Once the minimums are satisfied, the model gives priority to full-time hours and then minimizes overtime. It also accounts for preferences and how evenly work is distributed within contract groups.
 
-The project uses a synthetic dataset designed around realistic service-operation scheduling rules.
+![Individual employee assignments produced by the scheduling model.](screenshots/04_generated_schedule.png)
 
----
+## Check the roster against the contracts
 
-## 3. How the System Works
+In the [employee comparison](../data/output/workload_comparison_by_employee.csv), look up `EMP_032`. The baseline assigned four shifts. The optimized roster assigned five, enough to meet the part-time target. The same change appears for `EMP_038` and `EMP_039`.
 
-1. Load employee, site, availability, preference, and staffing-demand data.
-2. Check employee eligibility for each shift.
-3. Apply coverage, contract, role, skill, rest, and weekly-hour constraints.
-4. Solve the schedule using Google OR-Tools CP-SAT.
-5. Validate coverage, contract compliance, overtime, cost, preferences, and fairness.
-6. Generate manager, employee, site, Excel, CSV, and Power BI outputs.
+[Hours by employee](../data/output/contract_utilization_by_employee.csv) · [Contract summary](../data/output/contract_utilization_summary.csv) · [Scenario comparison](../data/output/scenario_analysis/scenario_summary.csv)
 
----
+## Publish a weekly schedule
 
-## 4. Optimization Method
+Each calendar cell gives the required headcount and the employees assigned to that site and shift. Highlighted overnight shifts end the next morning.
 
-The model uses binary assignment variables and four-stage lexicographic optimization:
+![First week of the all-sites calendar, with overnight shifts highlighted.](screenshots/05a_printable_schedule_week1.png)
 
-1. Maximize feasible Full-Time hours.
-2. Minimize overtime.
-3. Improve employee preference satisfaction.
-4. Improve workload fairness.
+[Week two](screenshots/05b_printable_schedule_week2.png) · [Manager workbook](../data/output/final_workforce_schedule_manager.xlsx) · [Individual rosters](../data/output/employee_rosters.xlsx) · [Site schedules](../data/output/site_schedules/) · [Power BI report](../dashboards/workforce_scheduling_dashboard.pbix)
 
-Higher-priority results are protected before lower-priority objectives are optimized.
+## Research and tools
 
-The complete mathematical formulation is available in:
-
-`reports/mathematical_formulation.md`
-
----
-
-## 5. Final Results
-
-| KPI | Greedy Baseline | Optimized Schedule |
-|---|---:|---:|
-| Coverage | 100% | 100% |
-| Understaffed shifts | 0 | 0 |
-| Labour cost | $79,411.80 | $79,208.56 |
-| Overtime | 4 hours | 0 hours |
-| Preference score | 3.31 | 3.41 |
-| Fairness score | 97.08 | 97.82 |
-| Full-Time minimum compliance | 100% | 100% |
-| Part-Time minimum compliance | 84.21% | 100% |
-
-**Solver status:** OPTIMAL
-
-**Solver runtime:** 2.86 seconds in the published run
-
-The optimized schedule maintained complete coverage while eliminating overtime and achieving full contract compliance.
-
----
-
-## 6. Problem Faced and Solution
-
-An earlier synthetic dataset did not contain enough suitable staffing demand to provide all employees with the intended minimum hours.
-
-A solver can optimize the available data, but it cannot repair unrealistic business inputs automatically.
-
-The issue was resolved by:
-
-- auditing staffing demand against employee contract capacity,
-- checking demand by role and required skill,
-- correcting the staffing-demand design,
-- enforcing the final Full-Time and Part-Time minimum-hour rules,
-- regenerating and validating the complete schedule.
-
-The final model achieves:
-
-- 100% coverage,
-- 100% Full-Time minimum compliance,
-- 100% Part-Time minimum compliance,
-- zero overtime,
-- zero contract violations.
-
----
-
-## 7. Raw Data to Final Schedule
-
-### Raw Employee Data
-
-![Raw Employee Data](screenshots/02_raw_employee_data.png)
-
-### Staffing Demand
-
-![Shift Demand](screenshots/03_shift_demand.png)
-
-### Generated Assignments
-
-![Generated Schedule](screenshots/04_generated_schedule.png)
-
-### Printable Manager Schedule — Week 1
-
-![Printable Schedule Week 1](screenshots/05a_printable_schedule_week1.png)
-
-### Printable Manager Schedule — Week 2
-
-![Printable Schedule Week 2](screenshots/05b_printable_schedule_week2.png)
-
----
-
-## 8. Power BI Dashboard
-
-The Power BI report contains two pages:
-
-1. Overview
-2. Shift assignments
-
-The report supports interactive filtering by site, week, shift, role, and employee.
-
-The Power BI file is included at:
-
-`dashboards/workforce_scheduling_dashboard.pbix`
-
-It can be opened using Power BI Desktop.
-
-### Overview
-
-![Power BI Overview](screenshots/06_powerbi_scheduling_overview.png)
-
-### Shift assignments
-
-![Power BI Shift assignments](screenshots/07_powerbi_schedule_operations.png)
-
----
-
-## 9. Main Outputs
-
-```text
-data/output/
-├── optimized_schedule.csv
-├── optimized_kpis.csv
-├── contract_utilization_by_employee.csv
-├── final_workforce_schedule_manager.xlsx
-├── employee_rosters.xlsx
-├── workforce_scheduling_project_summary.xlsx
-├── scenario_analysis/
-└── site_schedules/
-```
-
-The consolidated summary workbook contains:
-
-- Project Overview
-- How the System Works
-- Raw input data
-- Generated Schedule
-- Contract Validation
-
----
-
-## 10. Project Structure
-
-```text
-Optimization-Workforce-Scheduling-System/
-├── benchmark_case_study/
-├── dashboards/
-├── data/
-│   ├── synthetic/
-│   └── output/
-├── docs/
-│   └── screenshots/
-├── reports/
-├── src/
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
----
-
-## 11. Public Benchmark Case Study
-
-A separate public Multi-Activity, Multi-Day Shift Scheduling benchmark instance was solved and verified to test the optimization approach against established scheduling rules.
-
-### Benchmark instance
-
-| Measure | Result |
-|---|---:|
-| Instance | 5_7_10_2 |
-| Employees | 10 |
-| Activities | 2 |
-| Planning horizon | 7 days |
-| Interval length | 15 minutes |
-| Required hours | 302 |
-| Generated shifts | 35 |
-
-### Final benchmark result
-
-| Metric | Result |
-|---|---:|
-| Solver status | OPTIMAL |
-| Objective value | 0 |
-| Coverage shortage | 0 |
-| Coverage excess | 0 |
-| Constraint violations | 0 |
-| RosterViewer penalty | 0 |
-
-![Verified Benchmark Roster](../benchmark_case_study/docs/screenshots/optimal_roster_times.png)
-
-The solution was checked using:
-
-- automated parser and model tests,
-- an independent verification script,
-- RosterViewer,
-- the benchmark verification guidance.
-
-The benchmark administrator confirmed that a RosterViewer penalty of zero is valid when no constraint violations are displayed.
-
-The benchmark is kept separate from the synthetic business model because it uses:
-
-- 15-minute intervals,
-- multiple activities,
-- task switching inside shifts,
-- different contract and coverage rules.
-
-Full benchmark files, code, verification reports, screenshots, and results are available in:
-
-`benchmark_case_study/`
-
-## 12. Tools Used
-
-- Python
-- pandas
-- NumPy
-- Google OR-Tools CP-SAT
-- openpyxl
-- Excel
-- Power BI
-- Git and GitHub
-- RosterViewer
-
----
-
-## Project Status
-
-The optimization model, validation, baseline comparison, scenario analysis, Excel outputs, Power BI dashboard, and GitHub presentation materials are complete.
-
-## Resources Used
-
-Web search, AI tools, and online documentation were used for research, learning, troubleshooting, and technical reference.
-
+I used web searches, AI tools and technical documentation for research, learning and troubleshooting. The [public benchmark](../benchmark_case_study/) documents its own sources and verification.

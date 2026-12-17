@@ -1,48 +1,46 @@
 # Multi-site workforce scheduling
 
-Can a manager cover every shift without leaving part-time staff short of hours? I built a Python scheduling model and tested it against a simpler scheduling rule using the same synthetic workforce.
+**Every shift was covered, yet three part-time employees were each one shift short.** I built a Python scheduling model that gave all 60 employees their minimum hours and eliminated four hours of overtime in a two-week simulation.
 
-**60 people · 4 sites · 14 days · 452 assignments**
+[Excel roster](data/output/final_workforce_schedule_manager.xlsx) · [Power BI report](dashboards/workforce_scheduling_dashboard.pbix) · [Scheduling model](src/optimization_model.py)
 
-[See a manager’s roster](docs/screenshots/05a_printable_schedule_week1.png) · [Inspect the solver](src/optimization_model.py) · [Open the benchmark](benchmark_case_study/)
+## What full coverage missed
 
-![Power BI staffing overview for 60 employees, 452 assignments and 3,616 hours.](docs/screenshots/06_powerbi_scheduling_overview.png)
+I tested two schedules against the same demand across four sites. The first filled positions one at a time. The second used Google OR-Tools to consider the full two weeks together.
+
+![Power BI shows 452 assignments across four sites, 3,616 scheduled hours and zero overtime in the optimized roster.](docs/screenshots/06_powerbi_scheduling_overview.png)
+
+*Figure 1. The optimized schedule fills 210 morning, 210 evening and 32 night assignments.*
 
 ## Results
 
-Both schedules covered every position. The difference was **who got the hours**. The baseline left three of 19 part-time employees below their minimum and used four hours of overtime. The optimized schedule met every minimum without overtime.
-
-| Two-week comparison | Greedy baseline | Optimized |
+| Two-week measure | First schedule | Optimized schedule |
 | :--- | ---: | ---: |
-| Demand covered | 100% | 100% |
-| Part-time staff meeting minimum | 16 of 19 | 19 of 19 |
-| Full-time staff meeting minimum | 41 of 41 | 41 of 41 |
+| Assignments filled | 452 of 452 | 452 of 452 |
+| Part-time staff meeting minimum hours | 16 of 19 | 19 of 19 |
+| Full-time staff meeting minimum hours | 41 of 41 | 41 of 41 |
 | Overtime | 4 hours | 0 hours |
-| Modelled labour cost | $79,411.80 | $79,208.56 |
+| Estimated labour cost | $79,411.80 | $79,208.56 |
 
-The $203.24 difference is a result from this simulation. The model prioritizes hours and coverage, so the result does not establish a minimum possible cost or actual payroll savings.
+The [employee records](data/output/workload_comparison_by_employee.csv) show where the difference came from. Two retail associates and one warehouse associate each went from **32 to 40 hours**. With eight-hour shifts, five shifts are the fewest that meet the 38-hour target.
 
-[Compare metrics](data/output/kpi_comparison.csv) · [Check contract hours](data/output/contract_utilization_summary.csv) · [View the 452 assignments](data/output/optimized_schedule.csv)
+The $203.24 difference is a simulated cost comparison. The model prioritizes coverage and working hours, so another feasible roster could cost less.
 
-## How the schedule works
+## From a staffing plan to a shift
 
-I used Google OR-Tools CP-SAT to decide which eligible employee should fill each position. Availability, role, skills, hours and one assignment per day limit the choices. Each shift lasts eight hours, so reaching a 38-hour part-time minimum requires five shifts, or 40 hours.
+A supervisor can use the second page of the report to find a specific assignment. For example, the first row identifies the morning supervisor at Campus Facility Services on Monday, 3 August.
 
-The solver first maximizes full-time hours, then minimizes overtime. It then improves employee preferences and balances workload within contract groups while protecting higher-priority results.
+![Power BI shift explorer with filters for site, week, shift, role and employee. The first row shows a 7 a.m. supervisor start.](docs/screenshots/07_powerbi_schedule_operations.png)
 
-**The hardest part was the input data.** An early version had too little eligible demand for some roles. I [audited demand against capacity](data/output/demand_capacity_role_audit.csv), revised the synthetic test case and reran the checks. A manager facing that gap in practice would need to review staffing levels or shift design.
+*Figure 2. The same assignments feed the [printable weekly schedule](docs/screenshots/05a_printable_schedule_week1.png).*
 
-## Inspect the output
+## How I tested the model
 
-- **For a manager** — [Week one](docs/screenshots/05a_printable_schedule_week1.png), [week two](docs/screenshots/05b_printable_schedule_week2.png) and the [Excel schedule](data/output/final_workforce_schedule_manager.xlsx).
-- **For an analyst** — [Power BI overview](docs/screenshots/06_powerbi_scheduling_overview.png), [assignment explorer](docs/screenshots/07_powerbi_schedule_operations.png) and the [Power BI file](dashboards/workforce_scheduling_dashboard.pbix).
-- **For a technical review** — [Mathematical model](reports/mathematical_formulation.md), [alternative scenarios](data/output/scenario_analysis/scenario_summary.csv) and the [original walkthrough](docs/project-walkthrough.md).
+An early version of the synthetic data had too few eligible shifts for some roles. I [compared demand with staff capacity](data/output/demand_capacity_role_audit.csv), revised the inputs and reran both schedules. The [walkthrough](docs/project-walkthrough.md) traces the staffing requirements through to the final roster.
 
-## Separate benchmark
+I also solved a [separate public benchmark](benchmark_case_study/) with a different set of rules. An independent check of 1,344 activity intervals found **zero shortages and zero excesses**.
 
-I also solved a [seven-day public benchmark](benchmark_case_study/) with 10 employees and two activities. A separate verifier checked 1,344 coverage rows and reported zero shortage or excess intervals across 302 hours. This benchmark uses different rules from the four-site simulation.
-
-[Read the verification report](benchmark_case_study/data/output/benchmark_solution_optimal_0/verification_report.txt) · [See the roster](benchmark_case_study/docs/screenshots/optimal_roster_times.png)
+[Comparison data](data/output/kpi_comparison.csv) · [Mathematical formulation](reports/mathematical_formulation.md) · [Alternative schedules](data/output/scenario_analysis/scenario_summary.csv)
 
 <details>
 <summary><strong>Reproduce the optimized schedule</strong></summary>
@@ -55,7 +53,6 @@ python src/optimization_model.py
 ```
 
 This replaces the local `optimized_schedule.csv` and `optimized_kpis.csv` under `data/output/`. Check coverage, overtime and contract limits in [the saved KPIs](data/output/optimized_kpis.csv). Runtime and the exact assignment of equally suitable staff can vary. The separate benchmark has [its own instructions](benchmark_case_study/README.md).
-
 </details>
 
-[More projects by Ayman Azad](https://github.com/aymanazad600)
+[Ayman Azad · All projects](https://github.com/aymanazad600)
