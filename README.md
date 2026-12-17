@@ -6,6 +6,8 @@ Can a manager cover every shift without leaving part-time staff short of hours? 
 
 [See a manager’s roster](docs/screenshots/05a_printable_schedule_week1.png) · [Inspect the solver](src/optimization_model.py) · [Open the benchmark](benchmark_case_study/)
 
+![Power BI staffing overview for 60 employees, 452 assignments and 3,616 hours.](docs/screenshots/06_powerbi_scheduling_overview.png)
+
 ## Results
 
 Both schedules covered every position. The difference was **who got the hours**. The baseline left three of 19 part-time employees below their minimum and used four hours of overtime. The optimized schedule met every minimum without overtime.

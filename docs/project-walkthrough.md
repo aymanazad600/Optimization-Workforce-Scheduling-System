@@ -142,8 +142,8 @@ The final model achieves:
 
 The Power BI report contains two pages:
 
-1. Scheduling Overview
-2. Schedule Operations
+1. Overview
+2. Shift assignments
 
 The report supports interactive filtering by site, week, shift, role, and employee.
 
@@ -153,13 +153,13 @@ The Power BI file is included at:
 
 It can be opened using Power BI Desktop.
 
-### Scheduling Overview
+### Overview
 
-![Power BI Scheduling Overview](screenshots/06_powerbi_scheduling_overview.png)
+![Power BI Overview](screenshots/06_powerbi_scheduling_overview.png)
 
-### Schedule Operations
+### Shift assignments
 
-![Power BI Schedule Operations](screenshots/07_powerbi_schedule_operations.png)
+![Power BI Shift assignments](screenshots/07_powerbi_schedule_operations.png)
 
 ---
 
