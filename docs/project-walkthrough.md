@@ -38,6 +38,17 @@ Each calendar cell gives the required headcount and the employees assigned to th
 
 [Week two](screenshots/05b_printable_schedule_week2.png) · [Manager workbook](../data/output/final_workforce_schedule_manager.xlsx) · [Individual rosters](../data/output/employee_rosters.xlsx) · [Site schedules](../data/output/site_schedules/) · [Power BI report](../dashboards/workforce_scheduling_dashboard.pbix)
 
+## Reproduce the optimized schedule
+
+Use a fresh copy of the repository and a Python virtual environment. Run these commands from the repository root.
+
+```bash
+python -m pip install -r requirements.txt
+python src/optimization_model.py
+```
+
+This replaces `optimized_schedule.csv` and `optimized_kpis.csv` under `data/output/`. Compare the [saved measures](../data/output/optimized_kpis.csv) before and after running. Equally good schedules can assign different employees to a shift.
+
 ## Research and tools
 
 I used web searches, AI tools and technical documentation for research, learning and troubleshooting. The [public benchmark](../benchmark_case_study/) documents its own sources and verification.

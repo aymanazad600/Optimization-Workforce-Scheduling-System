@@ -1,102 +1,114 @@
 # Workforce scheduling
 
-**At 3:45 p.m., one employee clocks out. Who takes over?** I built two Python models to solve different parts of the scheduling problem. The first assigns people to activities as demand changes throughout the day. The second distributes shifts across four sites so employees get enough hours over two weeks.
+**Two people are on duty. Both are at the front desk. Who’s answering the phone?**
 
-[The 15-minute roster](#the-15-minute-roster) · [The four-site schedule](#the-four-site-schedule) · [Results](#results) · [Mathematical formulation](#mathematical-formulation)
+I built two scheduling tools in Python. One plans who does each job as people come and go. The other builds a two-week work schedule that gives employees enough hours while keeping every location staffed.
+
+[1 · Covering a shift change](#the-15-minute-roster) &nbsp; · &nbsp; [2 · Dividing hours across a team](#the-four-site-schedule) &nbsp; · &nbsp; [Results](#results)
 
 ## The 15-minute roster
 
-**Public benchmark · 10 employees · 7 days · 2 activities**
+### Who takes over when Jo goes home?
 
-The [published scheduling problem](https://www.schedulingbenchmarks.org/matsp/index.php) gives a staffing requirement for each activity every 15 minutes. I had to decide when each employee would start and finish work, and which activity they would cover while on duty.
+Imagine a service centre with a front desk and a phone line. At 3:30 pm, Alex greets visitors and Jo answers calls. Jo leaves in 15 minutes, just as Kim arrives. The supervisor needs one person on each job throughout the change.
 
-### One handoff, three people
+![On Mon 1 Jan, Jo leaves at 3:45 pm. Alex switches from the front desk to the phones and Kim takes the desk.](docs/screenshots/handoff.png)
 
-On the first afternoon, both activities need one person. Employee 7 finishes at 3:45 p.m. Employee 8 takes over Activity 2, and Employee 1 starts work on Activity 1. Follow Employee 8 across the two columns.
+*This example uses the times and assignments from a public scheduling challenge. I gave the unnamed workers and tasks familiar names to make the handoff easier to follow.*
 
-![At 3:45 p.m. Employee 7 leaves Activity 2, Employee 8 switches from Activity 1 to 2 and Employee 1 starts Activity 1.](docs/screenshots/handoff.png)
+### Why a start and finish time isn’t enough
 
-If Employee 8 had stayed on Activity 1, there would still have been two people at work. Both would have been doing the same job.
+Writing **“Alex works 9 am to 7 pm”** tells the supervisor when Alex is available. It leaves out four changes of duty. Here’s what Alex actually does during that shift in the example.
 
-### How the week held up
+![On Mon 1 Jan, Alex answers phones at 9 am, covers the desk at 11:45 am, returns to phones at 12:45 pm, takes the desk at 1:45 pm and answers phones from 3:45 to 7 pm.](docs/screenshots/day-eight.png)
 
-The model had to keep each person on an activity for at least an hour and leave at least 14 hours between shifts. In RosterViewer, each row represents one employee. Green and grey show the two activities. A change of colour within a shift marks a change of task.
+I built a schedule for **10 people over seven days**. The number of people needed on each job could change every 15 minutes. Each person had to stay on a task for at least an hour and get at least 14 hours off between shifts.
 
-![RosterViewer activity screen showing the first day’s shifts, including the switch between activities for Employee 8.](benchmark_case_study/docs/screenshots/optimal_roster_activities.png)
+**Did it work?** I wrote a second program to check both jobs every 15 minutes for the whole week. Across 35 shifts and 302 hours of work, **all 1,344 checks matched demand**. No job had too few or too many people.
 
-I checked the exported roster with a separate Python program. Seven days contain 672 quarter-hour intervals. Checking both activities gave **1,344 staffing checks**. All passed, with no shortages or excess staffing. The 10 employees worked **35 shifts totalling 302 hours**.
+<details>
+<summary><strong>See the original schedule in RosterViewer</strong></summary>
 
-[Explore the benchmark and weekly roster](benchmark_case_study/) · [Read the independent checks](benchmark_case_study/data/output/benchmark_solution_optimal_0/verification_report.txt)
+Each row is one employee. Green represents the front desk in the example and grey represents the phones. Follow row 8 to see Alex change duties.
+
+![RosterViewer showing employees’ activities on the first day.](benchmark_case_study/docs/screenshots/optimal_roster_activities.png)
+
+[Original scheduling challenge and verification](benchmark_case_study/)
+
+</details>
 
 ## The four-site schedule
 
-**Synthetic data · 60 employees · 14 days · 4 sites**
+### Every shift is filled. Why is Hayden short of hours?
 
-The first schedule filled all 452 positions at a security tower, retail centre, warehouse and campus. Yet three part-time employees were each one shift short. I compared that first plan, built one assignment at a time, with a model that considered all 14 days together.
+Imagine you manage a store. You’ve scheduled the right number of people for every shift, but Hayden checks the calendar and sees only **32 hours**. The part-time target is **at least 38 hours** over two weeks.
 
-### What changed for one employee?
+All shifts last eight hours. Four shifts leave Hayden six hours short. A fifth shift gets Hayden to **40 hours**. Can you give Hayden that shift without scheduling an extra person that evening?
 
-Hayden Anderson, a fictional retail associate, had four eight-hour shifts. That added up to 32 hours against a 38-hour target. The smallest workable schedule was five shifts, or 40 hours.
+### Start with one Thursday evening
 
-![Hayden worked August 8, 10, 11 and 12 in the first plan. The revised plan assigns August 8, 9, 13, 15 and 16.](docs/screenshots/hayden.png)
+On **Thu 13 Aug**, the store needs four people from 3 pm to 11 pm. Cameron and Taylor work in both plans. In the revised plan, Sam King and Hayden join them. Both plans cover the evening with 32 hours of work.
 
-The model moved several shifts and kept Saturday evening on 8 August. Two other [part-time employees](data/output/workload_comparison_by_employee.csv) also went from four shifts to five.
+![Thu 13 Aug 2026. Both plans cover four retail positions. Hayden Anderson and Sam King replace Sam Brown and Quinn Scott in the revised plan.](docs/screenshots/retail-team.png)
+
+### Now check both weeks
+
+A simple swap could leave someone else short. I built the second plan by looking at everyone’s availability, skills and hours together. Compare the two rows for each week below. **Thu 13** changes from a day off to an evening shift, and several other shifts move too.
+
+![Hayden’s August 2026 calendar. First plan covers Sat 8, Mon 10, Tue 11 and Wed 12. Revised plan covers Sat 8, Sun 9, Thu 13, Sat 15 and Sun 16.](docs/screenshots/hayden.png)
+
+*Morning shifts run from 7 am to 3 pm. Evening shifts run from 3 pm to 11 pm.*
 
 ## Results
 
-Both plans used the same staffing requirements and **3,616 working hours**. The difference was how those hours were divided.
+I tested both plans with **60 fictional employees** at a retail centre, a security tower, a warehouse and a campus. The first plan filled one opening at a time. The revised plan considered all four locations over the same two weeks.
 
-| Two-week simulation | First plan | Optimized plan |
+| What the supervisor checks | First plan | Revised plan |
 | :--- | ---: | ---: |
-| Positions filled | 452 of 452 | 452 of 452 |
-| Part-time employees meeting their target | 16 of 19 | **19 of 19** |
-| Full-time employees meeting their target | 41 of 41 | 41 of 41 |
-| Overtime | 4 hours | **0 hours** |
-| Estimated labour cost | $79,411.80 | $79,208.56 |
+| Did every shift have enough people? | Yes | Yes |
+| How many employees got their minimum hours? | 57 of 60 | **60 of 60** |
+| How many overtime hours were needed? | 4 | **0** |
+| How many hours did the team work? | 3,616 | 3,616 |
+| What was the estimated labour cost? | $79,411.80 | $79,208.56 |
 
-The revised plan cost **$203.24 less in the simulation**. That estimate compares these two rosters. The model gave coverage and working hours priority over cost.
+Hayden and two other part-time employees each gained one shift. The team worked the same total hours, and **estimated labour cost fell by $203.24** in this simulation.
 
-### Excel roster · Who is on duty?
+### What a supervisor sees
 
-Find **Saturday, 8 August** in the calendar. In the Harbour Retail Center evening row, Hayden is one of six employees covering 3 p.m. to 11 p.m. The yellow rows mark overnight shifts.
+**Excel · Who’s working tonight?** Find the Harbour Retail Center evening row under **Sat 8 Aug**. The store needs six people. Hayden is on the list. The yellow rows are overnight shifts.
 
-![Excel weekly schedule showing staffing requirements and employee names by date, site and shift.](docs/screenshots/05a_printable_schedule_week1.png)
+![First week of the Excel schedule with days across the top and shifts down the left.](docs/screenshots/05a_printable_schedule_week1.png)
 
-### Power BI · Where are the hours going?
+**Power BI · How busy is each location?** One person working one shift counts as one assignment. A store shift with six people counts as six. Of the 452 assignments across all four sites, the retail centre has the most at 128.
 
-The overview shows how staffing splits across sites and shifts. The retail centre has the largest number of assignments at 128. Across all sites, 32 assignments are overnight.
+![Power BI compares the number of assignments at each site and shows zero overtime.](docs/screenshots/06_powerbi_scheduling_overview.png)
 
-![Power BI overview showing all 452 assignments covered, 3,616 hours worked and no overtime.](docs/screenshots/06_powerbi_scheduling_overview.png)
+<details>
+<summary><strong>Find an individual shift in Power BI</strong></summary>
 
-The second page lets a supervisor filter by site, week, shift, role or employee. The first row shows Cameron Young starting at 7 a.m. at Campus Facility Services on Monday, 3 August.
+A supervisor can filter by location, week, shift, role or employee. In the first row, Cameron Young starts at 7 am on **Mon 3 Aug** at Campus Facility Services.
 
-![Power BI shift explorer with a filter bar, detailed assignments, daily counts and hours by role.](docs/screenshots/07_powerbi_schedule_operations.png)
+![Power BI shift list with filters and a breakdown of hours by role.](docs/screenshots/07_powerbi_schedule_operations.png)
 
-### Scheduling model · How does a shift get filled?
-
-For Hayden’s Saturday evening shift, the retail centre needs six associates. I first ruled out anyone unavailable or missing the required role or skill. The highlighted line tells the model to select exactly six eligible people for that shift.
-
-![Python source from optimization_model.py, lines 294–311. The last line makes the number assigned equal the required headcount.](docs/screenshots/coverage-rule.png)
+</details>
 
 ## Mathematical formulation
 
-Both models use Google OR-Tools CP-SAT. The [activity model](reports/activity_roster_formulation.md) chooses shift boundaries and tasks. The [four-site model](reports/mathematical_formulation.md) assigns employees to predefined shifts and sets the order in which staffing goals are optimized.
-
 <details>
-<summary><strong>Project files and reproducibility</strong></summary>
+<summary><strong>How the models work, with Python and project files</strong></summary>
 
-- **Public benchmark** — [Problem instance](benchmark_case_study/data/raw/5_7_10_2.xml), [solver](benchmark_case_study/src/solve_benchmark.py), [verified solution](benchmark_case_study/data/output/benchmark_solution_optimal_0/) and [run instructions](benchmark_case_study/README.md).
-- **Four-site simulation** — [Excel workbook](data/output/final_workforce_schedule_manager.xlsx), [Power BI file](dashboards/workforce_scheduling_dashboard.pbix), [Python model](src/optimization_model.py) and [comparison data](data/output/kpi_comparison.csv).
-- **Further analysis** — [Input design and walkthrough](docs/project-walkthrough.md), [staffing capacity check](data/output/demand_capacity_role_audit.csv) and [alternative scenarios](data/output/scenario_analysis/scenario_summary.csv).
+I used Google OR-Tools CP-SAT for both problems. For the weekly roster, the model chooses when shifts start and end and which task each person covers. For the four-site schedule, the shifts are fixed and the model chooses who works them.
 
-To reproduce the four-site schedule, use a fresh copy of this repository and a Python virtual environment.
+In the Python example below, the last line requires the number of eligible employees selected for a shift to equal the requested headcount. For the Thursday evening example, that number is four.
 
-```bash
-python -m pip install -r requirements.txt
-python src/optimization_model.py
-```
+![Python source showing the rule for assigning exactly the requested number of people to a shift.](docs/screenshots/coverage-rule.png)
 
-This replaces `optimized_schedule.csv` and `optimized_kpis.csv` under `data/output/`. Compare the [saved measures](data/output/optimized_kpis.csv) before and after running. Equally good schedules can assign different employees to a shift.
+| Model | Formulation | Code and data |
+| :--- | :--- | :--- |
+| Weekly roster | [Shift and activity rules](reports/activity_roster_formulation.md) | [Solver and verification](benchmark_case_study/) |
+| Four-site schedule | [Staffing and hours](reports/mathematical_formulation.md) | [Python model](src/optimization_model.py) · [Data and walkthrough](docs/project-walkthrough.md) |
+
+[Excel workbook](data/output/final_workforce_schedule_manager.xlsx) · [Power BI report](dashboards/workforce_scheduling_dashboard.pbix)
 
 </details>
 

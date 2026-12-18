@@ -8,7 +8,7 @@
 
 I used instance [5_7_10_2](data/raw/5_7_10_2.xml) from the public [Multi-Activity, Multi-Day Shift Scheduling Benchmark Instances](https://www.schedulingbenchmarks.org/matsp/index.php). Seven days give 672 quarter-hour intervals. Each one needs a separate staffing count for each activity.
 
-At 3:45 p.m. on day one, Employee 7 finishes work. Employee 8 switches to Activity 2 and Employee 1 begins Activity 1. The team keeps one person on each activity.
+For the illustration below, Activity 1 is the front desk and Activity 2 is the phone line. Alex, Jo and Kim stand for employees 8, 7 and 1. The names and duties are illustrative. The times come from the solved roster.
 
 ![The staffing handoff at 3:45 p.m.](../docs/screenshots/handoff.png)
 
