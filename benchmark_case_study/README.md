@@ -2,19 +2,23 @@
 
 **A roster can have the right total hours and still leave a team short at 10 a.m.** I scheduled 10 employees across two activities and checked coverage every 15 minutes. The final roster matched demand in all 1,344 checks.
 
-[Verified roster](data/output/benchmark_solution_optimal_0/employee_shifts.csv) · [Independent audit](data/output/benchmark_solution_optimal_0/verification_report.txt) · [Four-site scheduling project](../README.md)
+[Verified roster](data/output/benchmark_solution_optimal_0/employee_shifts.csv) · [Independent audit](data/output/benchmark_solution_optimal_0/verification_report.txt) · [Four-site scheduling project](../README.md#the-four-site-schedule)
 
 ## The scheduling problem
 
 I used instance [5_7_10_2](data/raw/5_7_10_2.xml) from the public [Multi-Activity, Multi-Day Shift Scheduling Benchmark Instances](https://www.schedulingbenchmarks.org/matsp/index.php). Seven days give 672 quarter-hour intervals. Each one needs a separate staffing count for each activity.
 
-![RosterViewer shows the activity assignments for the seven-day benchmark.](docs/screenshots/optimal_roster_activities.png)
+At 3:45 p.m. on day one, Employee 7 finishes work. Employee 8 switches to Activity 2 and Employee 1 begins Activity 1. The team keeps one person on each activity.
+
+![The staffing handoff at 3:45 p.m.](../docs/screenshots/handoff.png)
+
+![RosterViewer shows the opening hours of the seven-day benchmark.](docs/screenshots/optimal_roster_activities.png)
 
 *Figure 1. A shift can include both activities. The [shift view](docs/screenshots/optimal_roster_times.png) shows when each employee starts and finishes.*
 
 ## Building the roster
 
-I used [OR-Tools CP-SAT](src/solve_benchmark.py) to choose shift boundaries and assign one activity to each working interval. Each activity block must last at least an hour. Employees need at least 14 hours of rest between shifts and can start shifts on at most five consecutive days.
+The [mathematical formulation](../reports/activity_roster_formulation.md) describes the shift and activity decisions. I used [OR-Tools CP-SAT](src/solve_benchmark.py) to choose shift boundaries and assign one activity to each working interval. Each activity block must last at least an hour. Employees need at least 14 hours of rest between shifts and can start shifts on at most five consecutive days.
 
 ![The assigned workload for each of the ten employees compared with individual contract limits.](images/benchmark_results/employee_workload.png)
 
